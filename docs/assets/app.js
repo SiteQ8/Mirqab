@@ -354,6 +354,7 @@ function renderDefenses() {
 
 function budget(pos) {
   const sum = summarize(S.b, [...S.enabled]);
+  const says = S.enabled.size ? t(sum.release ? 'def.summaryRelease' : 'def.summary', { n: sum.stopped, total: sum.total }) : t('def.none');
   const cell = (k, v) => el('div', {}, [el('dt', { text: k }), el('dd', { dir: 'ltr', text: v })]);
   return el('section', { class: `budget${pos.over ? ' over' : ''}`, id: 'budget' }, [
     el('dl', {}, [cell(t('def.budget'), pos.budget), cell(t('def.spent'), pos.spent), cell(t('def.remaining'), pos.remaining)]),
@@ -362,7 +363,7 @@ function budget(pos) {
       button(t('def.clear'), () => choose([]), 'btn', { id: 'choose-none' }),
     ]),
     el('div', { class: 'meter', 'aria-hidden': 'true' }, el('i', { vars: { at: Math.min(1, pos.spent / pos.budget).toFixed(3) } })),
-    el('p', {}, [t('def.summary', { n: sum.stopped, total: sum.total }), sum.release ? ` ${t('mini.release')}` : '']),
+    el('p', { text: says }),
     pos.over ? el('p', { class: 'warning', text: t('def.over') }) : null,
   ]);
 }
@@ -437,9 +438,10 @@ function renderGlossary() {
 }
 function termRow(term) {
   const other = S.lang === 'ar' ? 'en' : 'ar';
+  const same = L(term).includes(term[other]) || term[other].includes(L(term));
   const src = term.ref && S.b.sources.sources.find((s) => s.id === term.ref);
   return el('div', {}, [
-    el('dt', {}, [L(term), ' ', term[other] === L(term) ? null : el('span', { class: 'soft', lang: other, text: term[other] })]),
+    el('dt', {}, [L(term), ' ', same ? null : el('bdi', { class: 'soft', lang: other, text: term[other] })]),
     el('dd', { text: L(term.def) }),
     src ? el('dd', { class: 'soft' }, [`${t('glo.ref')}: `, el('a', { href: src.url, target: '_blank', rel: 'noopener' }, L(src))]) : null,
   ]);

@@ -27,7 +27,7 @@ The safety system watches two of them, the refrigerant pressure in liquefaction 
 
 | Attack | How it moves | How it ends with no defenses |
 | --- | --- | --- |
-| Remote access to the liquefaction unit | A contractor's credentials, the business network, an operator console, the cooling | The safety system stops the plant |
+| Remote access to liquefaction | A contractor's credentials, the enterprise network, an operator console, the cooling | The safety system stops the plant |
 | Going for the safety system | An engineer's mail, the engineering workstation, the safety controller, the pressure | Gas is released |
 | False readings in the control room | The historian, the values on the screen, the tank pressure | The safety system stops the plant |
 | Ransomware at operations | A phishing message, the operations servers | The control room goes blind |

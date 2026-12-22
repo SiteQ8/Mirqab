@@ -33,7 +33,7 @@
       "ar": "وحدة التحكم المنطقية المبرمجة",
       "def": {
         "en": "A rugged controller that runs the logic behind the valves and motors in the field.",
-        "ar": "حاسوب صناعي متين ينفذ البرنامج الذي يحرك الصمامات والمحركات في الميدان."
+        "ar": "حاسوب صناعي متين ينفذ البرنامج الذي يحرك الصمامات والمحركات في المصنع."
       }
     },
     {
@@ -47,7 +47,7 @@
     },
     {
       "id": "hmi",
-      "en": "Human machine interface",
+      "en": "Human-machine interface",
       "ar": "واجهة المشغل",
       "def": {
         "en": "The screen where an operator reads the process and sends commands.",
@@ -152,7 +152,7 @@
     },
     {
       "id": "bog",
-      "en": "Boil off gas",
+      "en": "Boil-off gas",
       "ar": "الغاز المتبخر",
       "def": {
         "en": "Vapor that forms above the stored liquid and is drawn back to hold the tank pressure.",

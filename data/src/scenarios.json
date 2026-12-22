@@ -3,7 +3,7 @@
     {
       "id": "remote-liq",
       "order": 1,
-      "en": "Remote access to the liquefaction unit",
+      "en": "Remote access to liquefaction",
       "ar": "الوصول عن بعد إلى وحدة الإسالة",
       "inspiration": {
         "en": "Modeled on intrusions that began with stolen remote access to an operator's network.",
@@ -44,8 +44,8 @@
             "ar": "خدمات الوصول عن بعد"
           },
           "summary": {
-            "en": "Nothing stands in the way, so the attacker crosses from the business network into the plant network.",
-            "ar": "لا حاجز في الطريق، فيعبر المهاجم من شبكة المكاتب إلى شبكة المصنع."
+            "en": "Nothing stands in the way, so the attacker crosses from the enterprise network into the plant network.",
+            "ar": "لا حاجز في الطريق، فيعبر المهاجم من شبكة المؤسسة إلى شبكة المصنع."
           },
           "blocked_by": [
             "idmz",
@@ -118,11 +118,11 @@
         },
         "recover": {
           "en": "Have a verified operator put the setpoint back to normal, then restart the unit from a safe state.",
-          "ar": "ليعد مشغل موثوق القيمة إلى وضعها الطبيعي، ثم شغل الوحدة من حالة آمنة."
+          "ar": "كلف مشغلا موثوقا بإعادة القيمة إلى وضعها الطبيعي، ثم شغل الوحدة من حالة آمنة."
         },
         "postincident": {
-          "en": "Require multifactor authentication for remote access, and put a boundary between the business and plant networks.",
-          "ar": "اجعل المصادقة متعددة العوامل شرطا للوصول عن بعد، وضع حاجزا بين شبكة المكاتب وشبكة المصنع."
+          "en": "Require multifactor authentication for remote access, and put a boundary between the enterprise and plant networks.",
+          "ar": "اجعل المصادقة متعددة العوامل شرطا للوصول عن بعد، وضع حاجزا بين شبكة المؤسسة وشبكة المصنع."
         }
       }
     },
@@ -237,8 +237,8 @@
         }
       ],
       "lesson": {
-        "en": "The safety system is the last line. It belongs in its own zone, behind a key that a remote attacker cannot turn.",
-        "ar": "نظام السلامة آخر خط، فمكانه منطقة مستقلة، وخلف مفتاح لا يستطيع مهاجم بعيد أن يديره."
+        "en": "The safety system is the last line of defense. It belongs in its own zone, behind a key that a remote attacker cannot turn.",
+        "ar": "نظام السلامة آخر خط دفاع، فضعه في منطقة مستقلة، وخلف مفتاح لا يستطيع مهاجم بعيد أن يديره."
       },
       "playbook": {
         "prepare": {
@@ -359,11 +359,11 @@
         },
         "assess": {
           "en": "Compare the field sensors with the screen to learn the true tank pressure.",
-          "ar": "قارن مستشعرات الميدان بالشاشة لتعرف ضغط الخزان الحقيقي."
+          "ar": "قارن المستشعرات الميدانية بالشاشة لتعرف ضغط الخزان الحقيقي."
         },
         "contain": {
           "en": "Trust the field readings, act on the real pressure and isolate the historian.",
-          "ar": "اعتمد على قراءات الميدان، وتصرف وفق الضغط الحقيقي، واعزل خادم البيانات التاريخية."
+          "ar": "اعتمد على القراءات الميدانية، وتصرف وفق الضغط الحقيقي، واعزل خادم البيانات التاريخية."
         },
         "eradicate": {
           "en": "Remove the attacker from the historian, and restore honest reporting to the control room.",
@@ -371,7 +371,7 @@
         },
         "recover": {
           "en": "Bring the tank pressure back to normal, and confirm that the screen matches the field again.",
-          "ar": "أعد ضغط الخزان إلى وضعه الطبيعي، وتأكد أن الشاشة عادت تطابق الميدان."
+          "ar": "أعد ضغط الخزان إلى وضعه الطبيعي، وتأكد أن الشاشة عادت تطابق القراءات الميدانية."
         },
         "postincident": {
           "en": "Make the comparison of readings with independent sensors a permanent part of the control system.",
@@ -455,7 +455,7 @@
       ],
       "lesson": {
         "en": "With the network segmented and the backups offline, the plant keeps control and recovers. Ransomware at operations need not stop the process.",
-        "ar": "بتجزئة الشبكة وبنسخ مفصولة عنها يبقى التحكم في يد المصنع حتى يتعافى، فلا يلزم أن توقف برمجية الفدية العملية."
+        "ar": "بتجزئة الشبكة وبنسخ مفصولة عنها يبقى التحكم في يد المصنع حتى يتعافى، ولا يلزم أن يتوقف الإنتاج بسبب برمجية الفدية."
       },
       "playbook": {
         "prepare": {
@@ -484,7 +484,7 @@
         },
         "postincident": {
           "en": "Strengthen segmentation and mail defense, and confirm that the backups restore within the time the plant needs.",
-          "ar": "قو تجزئة الشبكة وحماية البريد، وتأكد أن النسخ تستعاد في الوقت الذي يحتاج إليه المصنع."
+          "ar": "أحكم تجزئة الشبكة وحماية البريد، وتأكد أن النسخ تستعاد في الوقت الذي يحتاج إليه المصنع."
         }
       }
     }

@@ -15,6 +15,13 @@ test('plan marks the first blocked step and stops the chain', () => {
   assert.equal(plan.outcome, 'contained');
 });
 
+test('a step that never came is neither stopped nor detected', () => {
+  const plan = planScenario(b, 'safety-target', ['email_filter', 'net_monitor']);
+  assert.equal(plan.steps[0].state, 'blocked');
+  for (const s of plan.steps.slice(1)) assert.deepEqual([s.state, s.blockedBy, s.detectedBy], ['pending', [], []], s.id);
+  assert.equal(plan.detected, false);
+});
+
 test('no defenses lets each scenario reach its process outcome', () => {
   assert.equal(runToEnd(b, 'remote-liq', NONE).outcome, 'safe-trip');
   assert.equal(runToEnd(b, 'safety-target', NONE).outcome, 'release');

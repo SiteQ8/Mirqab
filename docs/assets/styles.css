@@ -115,7 +115,7 @@ a { color: var(--brand-ink); text-decoration-thickness: 1px; text-underline-offs
 .mast-tools { display: flex; flex-wrap: wrap; gap: 8px; }
 .mast-tools .btn { background: none; border-color: var(--bar-edge); color: var(--bar-ink); }
 .tagline { margin-top: 16px; font-weight: 600; font-size: 1.25rem; line-height: 1.55; }
-.mast-source { margin-top: 4px; max-width: 78ch; color: var(--bar-muted); }
+.mast-source { margin-top: 4px; max-width: 85ch; color: var(--bar-muted); }
 .wall {
   height: 16px; background: var(--bg);
   -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='16' viewBox='0 0 40 16'%3E%3Cpath d='M0 16v-4h7V8h6V4h14v4h6v4h7v4z'/%3E%3C/svg%3E") bottom / 40px 16px repeat-x;
@@ -140,7 +140,7 @@ main { padding-block: 32px 64px; outline: 0; }
 
 /* the plant */
 .launch { display: flex; flex-wrap: wrap; gap: 8px; }
-.launch select { flex: 1 1 18rem; min-width: 0; font-weight: 600; }
+.launch select { flex: 1 1 18rem; min-width: 0; font-weight: 600; text-overflow: ellipsis; }
 .launch .btn { min-width: 9rem; }
 .hint { margin-top: 12px; color: var(--muted); }
 .plant { margin-top: 24px; background: var(--surface); border: 1px solid var(--line-strong); border-radius: var(--round); }
@@ -277,7 +277,7 @@ main { padding-block: 32px 64px; outline: 0; }
 .search + p { margin-block: 8px 16px; font-size: .875rem; }
 .terms { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 40px; }
 .terms > div { padding-block: 16px; border-top: 1px solid var(--line); }
-.terms dt span { margin-inline-start: 6px; font-weight: 400; font-size: .9375rem; }
+.terms dt bdi { margin-inline-start: 6px; font-weight: 400; font-size: .9375rem; }
 .terms dd { color: var(--muted); }
 .terms dd.soft { color: var(--faint); font-size: .875rem; }
 .about { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 48px; margin-top: 20px; }
@@ -328,9 +328,14 @@ main { padding-block: 32px 64px; outline: 0; }
   .btn, .outcome .btn { white-space: normal; }
 }
 @media (max-width: 480px) {
+  .tablist { padding-inline: 10px; }
+  .tab { flex: 1 0 auto; padding-inline: 6px; font-size: .9rem; }
   .brand { gap: 8px; }
   .mast-top { gap: 12px; }
   .mast-tools .btn:not(.icon-btn) { padding-inline: 12px; }
+}
+@media (max-width: 380px) {
+  .tab { font-size: .8125rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }

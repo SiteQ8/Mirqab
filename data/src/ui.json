@@ -5,7 +5,7 @@
   },
   "mast.source": {
     "en": "Choose the plant's defenses, launch an attack on it and see what happens. Every defense answers a requirement of IEC 62443, every attack step is a technique from MITRE ATT&CK for ICS, and a critical incident is reported to Qatar's National Cyber Security Agency within two hours.",
-    "ar": "تختار دفاعات المصنع، ثم تبدأ عليه هجوما وترى ما يحدث، ولكل دفاع متطلب يقابله في معيار IEC 62443، ولكل خطوة هجوم تقنية في إطار MITRE ATT&CK، والحادثة الحرجة تبلغ بها الوكالة الوطنية خلال ساعتين."
+    "ar": "تختار دفاعات المصنع، ثم تبدأ عليه هجوما وترى ما يحدث، ولكل دفاع متطلب يقابله في معيار IEC 62443، ولكل خطوة هجوم تقنية في إطار MITRE ATT&CK، والحادثة الحرجة تبلغ بها الوكالة الوطنية للأمن السيبراني خلال ساعتين."
   },
   "skip": {
     "en": "Skip to the content",
@@ -24,8 +24,8 @@
     "ar": "الدفاعات"
   },
   "tab.architecture": {
-    "en": "Architecture",
-    "ar": "المعمارية"
+    "en": "Network",
+    "ar": "الشبكة"
   },
   "tab.glossary": {
     "en": "Glossary",
@@ -50,10 +50,6 @@
   "mini.setDefenses": {
     "en": "No defenses chosen yet",
     "ar": "لم تختر دفاعات بعد"
-  },
-  "mini.release": {
-    "en": "A gas release is still possible.",
-    "ar": "ما زال تسرب الغاز ممكنا."
   },
   "range.title": {
     "en": "The plant",
@@ -347,9 +343,17 @@
     "en": "Choose all",
     "ar": "اختيار الكل"
   },
+  "def.none": {
+    "en": "No defenses chosen yet, so every attack reaches the plant.",
+    "ar": "لم تختر دفاعات بعد، فتصل الهجمات كلها إلى المصنع."
+  },
   "def.summary": {
-    "en": "With these, {n} of {total} attacks stop before they touch the process.",
-    "ar": "بهذه الدفاعات تتوقف {n} من {total} هجمات قبل أن تمس عمل المصنع."
+    "en": "These stop {n} of {total} attacks before they touch the process.",
+    "ar": "توقف هذه الدفاعات {n} من {total} هجمات قبل أن تمس عمل المصنع."
+  },
+  "def.summaryRelease": {
+    "en": "These stop {n} of {total} attacks before they touch the process, but a gas release is still possible.",
+    "ar": "توقف هذه الدفاعات {n} من {total} هجمات قبل أن تمس عمل المصنع، لكن تسرب الغاز ما زال ممكنا."
   },
   "def.affordHint": {
     "en": "More than what is left of the budget.",
@@ -361,7 +365,7 @@
   },
   "arch.intro": {
     "en": "The network is drawn in levels, from the offices down to the field, and every defense sits at one of them.",
-    "ar": "الشبكة مرسومة في مستويات، من المكاتب نزولا إلى الأجهزة في الميدان، ولكل دفاع مستوى يقع فيه."
+    "ar": "الشبكة مرسومة في مستويات، من المكاتب نزولا إلى الأجهزة الميدانية، ولكل دفاع مستوى يقع فيه."
   },
   "arch.level": {
     "en": "Level {n}",
@@ -497,7 +501,7 @@
   },
   "popup.body1": {
     "en": "Mirqab is independent work by Ali AlEnezi. The plant is fictional and has nothing to do with any real facility or company, and the range does not represent the National Cyber Security Agency of Qatar.",
-    "ar": "مرقاب عمل مستقل لعلي العنزي، والمصنع فيه افتراضي لا صلة له بأي منشأة أو شركة حقيقية، ولا يمثل الوكالة الوطنية للأمن السيبراني في قطر."
+    "ar": "مرقاب عمل مستقل لعلي العنزي، والمصنع فيه افتراضي لا صلة له بأي منشأة أو شركة حقيقية، والميدان لا يمثل الوكالة الوطنية للأمن السيبراني في قطر."
   },
   "popup.body2": {
     "en": "Use it to learn how a plant is defended, never to operate a live system or interfere with one.",

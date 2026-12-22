@@ -42,6 +42,14 @@ test('every control references real steps', () => {
   }
 });
 
+test('the card of a defense says what the attacks say about it', () => {
+  const lists = (field, id) => b.scenarios.scenarios.flatMap((s) => s.steps).filter((st) => (st[field] || []).includes(id)).map((st) => st.id).sort();
+  for (const c of b.controls.controls) {
+    assert.deepEqual([...c.blocks].sort(), lists('blocked_by', c.id), `${c.id} blocks`);
+    assert.deepEqual([...c.detects].sort(), lists('detected_by', c.id), `${c.id} detects`);
+  }
+});
+
 test('every scenario is well formed', () => {
   const controls = new Set(b.controls.controls.map((c) => c.id));
   for (const s of b.scenarios.scenarios) {

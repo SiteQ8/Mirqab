@@ -60,8 +60,10 @@ export function planScenario(b, scenarioId, enabled) {
   let safetyIntact = true;
   let detected = false;
   for (const st of sc.steps) {
-    const blockedBy = (st.blocked_by || []).filter((id) => set.has(id));
-    const detectedBy = (st.detected_by || []).filter((id) => set.has(id));
+    // once the attack is stopped nothing further happens, so there is nothing left to stop or see
+    const acts = (ids) => (stopped ? [] : (ids || []).filter((id) => set.has(id)));
+    const blockedBy = acts(st.blocked_by);
+    const detectedBy = acts(st.detected_by);
     let state;
     if (stopped) {
       state = 'pending';
