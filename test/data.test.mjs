@@ -50,7 +50,7 @@ test('every scenario is well formed', () => {
     if (s.safety_step) assert.ok(ids.includes(s.safety_step), `${s.id} missing safety step`);
     if (s.target_var) assert.ok(b.plant.units.some((u) => u.vars.some((v) => v.key === s.target_var)), `${s.id} bad target var`);
     for (const st of s.steps) {
-      assert.ok(st.technique && /^T\d{4}$/.test(st.technique.id), `${st.id} bad technique id`);
+      assert.ok(st.technique && /^T\d{4}(\.\d{3})?$/.test(st.technique.id), `${st.id} bad technique id`);
       for (const id of [...(st.blocked_by || []), ...(st.detected_by || [])]) assert.ok(controls.has(id), `${st.id} references missing control ${id}`);
     }
     for (const ph of b.ir.phases) assert.ok(s.playbook[ph.id], `${s.id} playbook missing ${ph.id}`);

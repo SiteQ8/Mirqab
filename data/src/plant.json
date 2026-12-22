@@ -47,8 +47,8 @@
       "en": "Acid gas removal",
       "ar": "إزالة الغازات الحمضية",
       "desc": {
-        "en": "An amine system strips out carbon dioxide and hydrogen sulphide, so the gas does not freeze or corrode what comes after.",
-        "ar": "يزيل محلول الأمين ثاني أكسيد الكربون وكبريتيد الهيدروجين، فلا يتجمد الغاز ولا تتآكل المراحل التالية."
+        "en": "An amine system strips out carbon dioxide and hydrogen sulphide, so nothing freezes in the cold section or corrodes what comes after.",
+        "ar": "يزيل محلول الأمين ثاني أكسيد الكربون وكبريتيد الهيدروجين، فلا يتجمد شيء في القسم البارد ولا تتآكل المراحل التالية."
       },
       "vars": [
         {
@@ -56,11 +56,11 @@
           "en": "Residual CO₂",
           "ar": "ثاني أكسيد الكربون",
           "unit": "ppm",
-          "normal": 45,
+          "normal": 20,
           "min": 0,
-          "warn": 90,
-          "trip": 130,
-          "limit": 180
+          "warn": 50,
+          "trip": 75,
+          "limit": 100
         },
         {
           "key": "amine_temp",
@@ -92,22 +92,22 @@
       },
       "vars": [
         {
-          "key": "moisture_ppm",
+          "key": "moisture_ppb",
           "en": "Residual moisture",
           "ar": "الرطوبة المتبقية",
-          "unit": "ppm",
-          "normal": 1,
+          "unit": "ppb",
+          "normal": 50,
           "min": 0,
-          "warn": 3,
-          "trip": 5,
-          "limit": 8
+          "warn": 100,
+          "trip": 300,
+          "limit": 500
         }
       ],
       "short": {
         "en": "Dehydration",
         "ar": "التجفيف"
       },
-      "display": "moisture_ppm"
+      "display": "moisture_ppb"
     },
     {
       "id": "liq",
@@ -133,9 +133,9 @@
           "limit": 70
         },
         {
-          "key": "cold_box_temp",
-          "en": "Cold box temperature",
-          "ar": "حرارة الصندوق البارد",
+          "key": "lng_temp",
+          "en": "LNG temperature at the outlet",
+          "ar": "حرارة الغاز المسال عند الخروج",
           "unit": "°C",
           "normal": -161,
           "min": -170,

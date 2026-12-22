@@ -91,7 +91,7 @@ const tools = [
       if (!s) throw new Error(`unknown scenario: ${args.id}`);
       return {
         id: s.id, name: bi(s), inspiration: bi(s.inspiration), target_var: s.target_var, critical_step: s.critical_step, safety_step: s.safety_step,
-        steps: s.steps.map((st) => ({ id: st.id, name: bi(st), summary: bi(st.summary), technique: { id: st.technique.id, name: bi(st.technique), url: `https://attack.mitre.org/techniques/${st.technique.id}/` }, blocked_by: st.blocked_by, detected_by: st.detected_by })),
+        steps: s.steps.map((st) => ({ id: st.id, name: bi(st), summary: bi(st.summary), technique: { id: st.technique.id, name: bi(st.technique), url: `https://attack.mitre.org/techniques/${st.technique.id.replace('.', '/')}/` }, blocked_by: st.blocked_by, detected_by: st.detected_by })),
         lesson: bi(s.lesson),
         playbook: bundle.ir.phases.map((p) => ({ phase: p.id, name: bi(p), action: bi(s.playbook[p.id]) })),
       };

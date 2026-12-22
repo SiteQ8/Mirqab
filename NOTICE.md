@@ -8,7 +8,7 @@ Mirqab is independent work by Ali AlEnezi. It is not affiliated with, endorsed b
 
 The range is built on public documents, and the text in it is our own.
 
-- National Cyber Security Agency of Qatar: the National Incident Management Framework, its guidelines on ransomware and denial of service, and the National Cyber Security Strategy 2024 to 2030
+- National Cyber Security Agency of Qatar: the National Information Assurance Standard v2.1, the National Incident Management Framework, its guidelines on ransomware and denial of service, and the National Cyber Security Strategy 2024 to 2030
 - NIST SP 800-82, Guide to Operational Technology Security
 - NIST SP 800-61, incident response recommendations
 - ISA/IEC 62443 series for industrial automation and control systems security

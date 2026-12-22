@@ -3,8 +3,8 @@
     {
       "id": "remote-liq",
       "order": 1,
-      "en": "Remote access to the cold box",
-      "ar": "الوصول عن بعد إلى الصندوق البارد",
+      "en": "Remote access to the liquefaction unit",
+      "ar": "الوصول عن بعد إلى وحدة الإسالة",
       "inspiration": {
         "en": "Modeled on intrusions that began with stolen remote access to an operator's network.",
         "ar": "مأخوذ عن اختراقات بدأت بحساب مسروق للوصول عن بعد إلى شبكة منشأة."
@@ -39,9 +39,9 @@
           "en": "Cross into the plant network",
           "ar": "العبور إلى شبكة المصنع",
           "technique": {
-            "id": "T0866",
-            "en": "Exploitation of Remote Services",
-            "ar": "استغلال خدمات الوصول عن بعد"
+            "id": "T0886",
+            "en": "Remote Services",
+            "ar": "خدمات الوصول عن بعد"
           },
           "summary": {
             "en": "Nothing stands in the way, so the attacker crosses from the business network into the plant network.",
@@ -58,9 +58,9 @@
           "en": "Reach an operator console",
           "ar": "الوصول إلى شاشة المشغل",
           "technique": {
-            "id": "T0855",
-            "en": "Unauthorized Command Message",
-            "ar": "أمر تحكم غير مصرح به"
+            "id": "T0823",
+            "en": "Graphical User Interface",
+            "ar": "الواجهة الرسومية"
           },
           "summary": {
             "en": "The attacker gets to an operator console and prepares to send commands to the process.",
@@ -163,13 +163,13 @@
           "en": "Take the engineering workstation",
           "ar": "السيطرة على محطة العمل الهندسية",
           "technique": {
-            "id": "T0818",
-            "en": "Engineering Workstation Compromise",
-            "ar": "اختراق محطة العمل الهندسية"
+            "id": "T0867",
+            "en": "Lateral Tool Transfer",
+            "ar": "نقل الأدوات بين الأجهزة"
           },
           "summary": {
-            "en": "From that foothold the attacker takes the engineering workstation that programs the controllers.",
-            "ar": "ومن جهاز المهندس يسيطر على محطة العمل الهندسية التي تبرمج منها وحدات التحكم."
+            "en": "From that foothold the attacker copies tools onto the engineering workstation that programs the controllers, and takes it over.",
+            "ar": "ومن جهاز المهندس ينقل أدواته إلى محطة العمل الهندسية التي تبرمج منها وحدات التحكم، فيسيطر عليها."
           },
           "blocked_by": [
             "allowlist_ews",
@@ -182,9 +182,9 @@
           "en": "Reach the safety controller",
           "ar": "الوصول إلى وحدة السلامة",
           "technique": {
-            "id": "T0866",
-            "en": "Exploitation of Remote Services",
-            "ar": "استغلال خدمات الوصول عن بعد"
+            "id": "T0886",
+            "en": "Remote Services",
+            "ar": "خدمات الوصول عن بعد"
           },
           "summary": {
             "en": "The safety system shares the network, so the attacker reaches its controller.",
@@ -262,8 +262,8 @@
           "ar": "أعد برنامج السلامة من نسخة موثوقة، وأخرج المهاجم من محطة العمل."
         },
         "recover": {
-          "en": "Prove that the safety trip works on a real high reading before the unit returns to service.",
-          "ar": "تأكد أن نظام السلامة يوقف الوحدة عند قراءة مرتفعة حقيقية قبل أن تعود إلى الخدمة."
+          "en": "Prove with a test signal at the sensor that the safety trip works, before the unit returns to service.",
+          "ar": "تأكد بإشارة اختبار عند المستشعر أن نظام السلامة يوقف الوحدة، قبل أن تعود إلى الخدمة."
         },
         "postincident": {
           "en": "Separate safety from control for good, and require a physical key for any change to the safety logic.",
@@ -295,8 +295,8 @@
             "ar": "استغلال خدمات الوصول عن بعد"
           },
           "summary": {
-            "en": "The attacker uses the data historian as a quiet bridge deeper into the plant.",
-            "ar": "يعبر المهاجم من خادم البيانات التاريخية إلى داخل المصنع من غير أن يلفت النظر."
+            "en": "Through a weakness in the data historian the attacker crosses quietly deeper into the plant.",
+            "ar": "يستغل المهاجم ثغرة في خادم البيانات التاريخية، فيعبر منه إلى داخل المصنع من غير أن يلفت النظر."
           },
           "blocked_by": [
             "allowlist_ews"
@@ -310,9 +310,9 @@
           "en": "Fake the values on the screen",
           "ar": "تزييف قيم الشاشة",
           "technique": {
-            "id": "T0856",
-            "en": "Spoof Reporting Message",
-            "ar": "تزييف رسائل القراءات"
+            "id": "T1692.002",
+            "en": "Unauthorized Message: Reporting Message",
+            "ar": "رسالة غير مصرح بها: رسالة القراءات"
           },
           "summary": {
             "en": "The attacker replays normal values to the control room, so the operator sees nothing wrong.",
@@ -335,8 +335,8 @@
             "ar": "تغيير قيم التشغيل"
           },
           "summary": {
-            "en": "Behind the faked screen the attacker lets the tank pressure drift upward.",
-            "ar": "وخلف الشاشة المزيفة يترك ضغط الخزان يرتفع شيئا فشيئا."
+            "en": "Behind the faked screen the attacker changes the setpoint that draws off the boil-off gas, and the tank pressure drifts upward.",
+            "ar": "وخلف الشاشة المزيفة يغير القيمة المضبوطة لسحب الغاز المتبخر، فيرتفع ضغط الخزان شيئا فشيئا."
           },
           "blocked_by": [
             "hmi_integrity"

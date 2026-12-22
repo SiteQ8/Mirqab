@@ -4,8 +4,8 @@
     "ar": "ميدان سيبراني للتدريب على حماية مصنع غاز مسال في قطر"
   },
   "mast.source": {
-    "en": "Choose the plant's defenses, launch an attack on it and see what happens. Every defense answers a requirement of IEC 62443, every attack step is a technique from MITRE ATT&CK for ICS, and the response follows Qatar's National Incident Management Framework.",
-    "ar": "تختار دفاعات المصنع، ثم تبدأ عليه هجوما وترى ما يحدث، ولكل دفاع متطلب يقابله في معيار IEC 62443، ولكل خطوة هجوم تقنية في إطار MITRE ATT&CK، والاستجابة على مراحل الإطار الوطني لإدارة الحوادث في قطر."
+    "en": "Choose the plant's defenses, launch an attack on it and see what happens. Every defense answers a requirement of IEC 62443, every attack step is a technique from MITRE ATT&CK for ICS, and a critical incident is reported to Qatar's National Cyber Security Agency within two hours.",
+    "ar": "تختار دفاعات المصنع، ثم تبدأ عليه هجوما وترى ما يحدث، ولكل دفاع متطلب يقابله في معيار IEC 62443، ولكل خطوة هجوم تقنية في إطار MITRE ATT&CK، والحادثة الحرجة تبلغ بها الوكالة الوطنية خلال ساعتين."
   },
   "skip": {
     "en": "Skip to the content",
@@ -276,8 +276,8 @@
     "ar": "الاستجابة للحادثة"
   },
   "playbook.note": {
-    "en": "The phases of Qatar's National Incident Management Framework, what to do in each, and when a critical incident is reported.",
-    "ar": "مراحل الإطار الوطني لإدارة الحوادث في قطر، وما تفعله في كل منها، ومتى تبلغ عن الحادثة الحرجة."
+    "en": "Seven phases from preparation to the lessons learned, what to do in each, and when a critical incident is reported to the National Cyber Security Agency.",
+    "ar": "سبع مراحل من الاستعداد إلى الدروس المستفادة، وما تفعله في كل منها، ومتى تبلغ الوكالة الوطنية للأمن السيبراني بالحادثة الحرجة."
   },
   "def.title": {
     "en": "Your defenses",
@@ -432,8 +432,8 @@
     "ar": "على ماذا بني"
   },
   "about.source": {
-    "en": "The defenses draw on NIST SP 800-82. The levels follow the Purdue model, the requirements IEC 62443, the attack steps MITRE ATT&CK for ICS, and the response the National Incident Management Framework of Qatar's National Cyber Security Agency.",
-    "ar": "مرجع الدفاعات دليل NIST SP 800-82، والمستويات من نموذج بيردو، والمتطلبات من معيار IEC 62443، وخطوات الهجوم من إطار MITRE ATT&CK للأنظمة الصناعية، والاستجابة من الإطار الوطني لإدارة الحوادث الصادر عن الوكالة الوطنية للأمن السيبراني في قطر."
+    "en": "The defenses draw on NIST SP 800-82. The levels follow the Purdue model, the requirements IEC 62443, the attack steps MITRE ATT&CK for ICS, and the phases of the response NIST SP 800-61. The two hours for reporting a critical incident come from the National Information Assurance Standard of Qatar's National Cyber Security Agency.",
+    "ar": "مرجع الدفاعات دليل NIST SP 800-82، والمستويات من نموذج بيردو، والمتطلبات من معيار IEC 62443، وخطوات الهجوم من إطار MITRE ATT&CK للأنظمة الصناعية، ومراحل الاستجابة من دليل NIST SP 800-61، أما مهلة الساعتين للإبلاغ عن الحادثة الحرجة فمن معيار تأمين المعلومات الوطنية الصادر عن الوكالة الوطنية للأمن السيبراني في قطر."
   },
   "about.limitsTitle": {
     "en": "Its limits",
@@ -489,7 +489,7 @@
   },
   "footer.framework": {
     "en": "The national incident framework",
-    "ar": "الإطار الوطني لإدارة الحوادث"
+    "ar": "الإطار الوطني لإدارة الحوادث السيبرانية"
   },
   "popup.title": {
     "en": "For learning only",

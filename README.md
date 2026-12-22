@@ -27,7 +27,7 @@ The safety system watches two of them, the refrigerant pressure in liquefaction 
 
 | Attack | How it moves | How it ends with no defenses |
 | --- | --- | --- |
-| Remote access to the cold box | A contractor's credentials, the business network, an operator console, the cooling | The safety system stops the plant |
+| Remote access to the liquefaction unit | A contractor's credentials, the business network, an operator console, the cooling | The safety system stops the plant |
 | Going for the safety system | An engineer's mail, the engineering workstation, the safety controller, the pressure | Gas is released |
 | False readings in the control room | The historian, the values on the screen, the tank pressure | The safety system stops the plant |
 | Ransomware at operations | A phishing message, the operations servers | The control room goes blind |
@@ -42,7 +42,7 @@ There are fifteen, from mail filtering to a physical key on the safety controlle
 
 ## The response
 
-Every attack has a playbook in the phases of Qatar's National Incident Management Framework: prepare, detect and report, assess and triage, contain, eradicate, recover, and after the incident. A critical incident is reported to the National Cyber Security Agency within two hours.
+Every attack has a playbook in seven phases, after the life cycle of NIST SP 800-61: prepare, detect and report, assess and triage, contain, eradicate, recover, and after the incident. A critical incident is reported to the National Cyber Security Agency within two hours, which is control IM 8 of Qatar's National Information Assurance Standard.
 
 ![Gas is released when the safety system is defeated](media/release-en.png)
 
@@ -97,7 +97,7 @@ A mirqab is the instrument a watchman looked through from the old forts of Qatar
 
 ## Sources
 
-- National Cyber Security Agency of Qatar: the National Incident Management Framework, the guidelines on ransomware and on distributed denial of service attacks, and the National Cyber Security Strategy 2024 to 2030
+- National Cyber Security Agency of Qatar: the National Information Assurance Standard v2.1, the National Incident Management Framework, the guidelines on ransomware and on distributed denial of service attacks, and the National Cyber Security Strategy 2024 to 2030
 - NIST SP 800-82 Rev 3, Guide to Operational Technology Security
 - NIST SP 800-61 Rev 3, Incident Response Recommendations and Considerations
 - ISA/IEC 62443 series for industrial automation and control systems security
@@ -107,7 +107,7 @@ The links are in the About tab of the site and in `data/src/sources.json`.
 
 ## Limits
 
-The plant is fictional and stands for no real facility. The attack paths carry no operational detail that could help an attacker. Mirqab is independent work for learning: it is not affiliated with or endorsed by the National Cyber Security Agency, and it does not replace its framework. See [NOTICE.md](NOTICE.md).
+The plant is fictional and stands for no real facility. The attack paths carry no operational detail that could help an attacker. Mirqab is independent work for learning: it is not affiliated with or endorsed by the National Cyber Security Agency, and it does not replace its documents. See [NOTICE.md](NOTICE.md).
 
 <!-- about -->
 ## The author and the book
@@ -116,12 +116,12 @@ The plant is fictional and stands for no real facility. The attack paths carry n
 
 Mirqab is by [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait who leads security architecture at one of the largest financial institutions in the country and chairs cybersecurity risk committees in the financial sector in Kuwait and the Arabian Gulf.
 
-Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). When the details of a new attack on an energy plant are published, its steps go into the range and the defenses are tried against them. The chapter then names the ones that held. It adds:
+Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). When the details of an attack on an energy plant are published, its steps are replayed in Mirqab against the defenses, and the chapter names the ones that held. It adds:
 
 - An attack on the safety system itself, as in the Triton case, and the five defenses that would each have stopped it here (chapter 2, Threat Actors and Landmark Incidents)
 - Where each defense sits in the levels of a plant network, from office mail to the key on the safety controller (chapter 11, Security Architecture in Practice)
 - An attack the reader follows step by step, from a message to an engineer to the liquefaction unit (chapter 14, Critical Infrastructure and Operational Technology)
-- The phases of Qatar’s national incident framework, with a critical incident reported within two hours (chapter 19, Security Operations, Threat Intelligence and Incident Response)
+- A response playbook for each attack in seven phases, with a critical incident reported to Qatar’s National Cyber Security Agency within two hours (chapter 19, Security Operations, Threat Intelligence and Incident Response)
 
 The [About page](https://mirqab.3li.info/about/en/) shows where each of these lands in the book.
 
@@ -139,12 +139,12 @@ The [About page](https://mirqab.3li.info/about/en/) shows where each of these la
 
 تستخدم معلومات الأداة في تحديث كتابه [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/).
 
-حين تنشر تفاصيل هجوم جديد على منشأة طاقة تضاف خطواته إلى الميدان وتجرب عليه الدفاعات، ثم يذكر الفصل ما صمد منها.
+إذا نشرت تفاصيل هجوم على منشأة طاقة أعيدت خطواته في مرقاب أمام الدفاعات، فيعرف القارئ من الفصل ما صمد منها.
 
 - استهداف نظام السلامة نفسه كما حدث في هجوم Triton، والدفاعات الخمسة التي يكفي أي منها لصده (الفصل 2، التهديدات والمهاجمون)
-- هجوم يتتبعه القارئ خطوة خطوة، من رسالة إلى أحد المهندسين إلى وحدة الإسالة (الفصل 12، أمن الأنظمة الصناعية وإنترنت الأشياء)
+- هجوم يتتبعه القارئ خطوة خطوة، من رسالة تصل إلى أحد المهندسين حتى وحدة الإسالة (الفصل 12، أمن الأنظمة الصناعية وإنترنت الأشياء)
 - موضع كل دفاع من مستويات شبكة المصنع، من بريد الموظفين إلى مفتاح وحدة السلامة (الفصل 13، المعمارية الأمنية)
-- مراحل الإطار الوطني لإدارة الحوادث في قطر، والإبلاغ عن الحادثة الحرجة خلال ساعتين (الفصل 15، الاستجابة للحوادث والتحقيق الرقمي)
+- دليل استجابة لكل هجوم في سبع مراحل، وفيه الإبلاغ عن الحادثة الحرجة إلى الوكالة الوطنية للأمن السيبراني في قطر خلال ساعتين (الفصل 15، الاستجابة للحوادث والتحقيق الرقمي)
 
 في [صفحة عن الأداة](https://mirqab.3li.info/about/) موضع كل إضافة من فصول الكتاب.
 

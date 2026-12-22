@@ -250,7 +250,7 @@ function stepRow(step, now) {
       el('p', { text: L(step.summary) }),
       el('p', { class: 'soft' }, [
         el('bdi', { text: t('kill.technique') }), ': ',
-        el('a', { href: `https://attack.mitre.org/techniques/${step.technique.id}/`, target: '_blank', rel: 'noopener' }, `${step.technique.id} ${L(step.technique)}`),
+        el('a', { href: `https://attack.mitre.org/techniques/${step.technique.id.replace('.', '/')}/`, target: '_blank', rel: 'noopener' }, `${step.technique.id} ${L(step.technique)}`),
       ]),
       by(t('kill.blockedBy'), step.blockedBy, 'ok'),
       by(t('kill.detectedBy'), step.detectedBy, 'warn'),
