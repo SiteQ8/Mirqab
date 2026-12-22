@@ -1,6 +1,5 @@
-// Mirqab engine. Pure functions over the bundle: planning attack paths, running the process
-// simulation, scoring posture. No DOM and no dependencies so the site, the tests and the MCP
-// server all share exactly the same logic.
+// The engine of Mirqab: plans an attack against the chosen defenses, runs the process and adds up
+// the coverage. It never touches the page, so the site, the tests and the MCP server share it.
 
 export const SCHEMA = 'mirqab/1';
 
@@ -13,7 +12,7 @@ export function index(b) {
   for (const u of b.plant.units) {
     for (const v of u.vars) {
       const noise = Math.max((v.warn - v.normal) * 0.04, 0.2);
-      vmeta.set(v.key, { ...v, unit: u.id, noise });
+      vmeta.set(v.key, { ...v, owner: u.id, noise });
     }
   }
   const controls = new Map(b.controls.controls.map((c) => [c.id, c]));

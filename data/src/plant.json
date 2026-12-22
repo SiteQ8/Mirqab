@@ -7,8 +7,8 @@
       "en": "Gas receiving",
       "ar": "استقبال الغاز",
       "desc": {
-        "en": "Feed gas arrives from the field, is metered and its pressure is set before treatment begins.",
-        "ar": "يصل الغاز من الحقل فيُقاس ويُضبط ضغطه قبل أن تبدأ المعالجة."
+        "en": "Gas arrives from the field, is metered and has its pressure set before treatment begins.",
+        "ar": "يصل الغاز من الحقل، فيقاس ويضبط ضغطه قبل أن تبدأ المعالجة."
       },
       "vars": [
         {
@@ -25,7 +25,7 @@
         {
           "key": "feed_flow",
           "en": "Feed flow",
-          "ar": "تدفق التغذية",
+          "ar": "معدل التغذية",
           "unit": "MMSCFD",
           "normal": 1200,
           "min": 850,
@@ -47,14 +47,14 @@
       "en": "Acid gas removal",
       "ar": "إزالة الغازات الحمضية",
       "desc": {
-        "en": "An amine system strips carbon dioxide and hydrogen sulphide so the gas will not freeze or corrode downstream.",
-        "ar": "يزيل نظام الأمين ثاني أكسيد الكربون وكبريتيد الهيدروجين حتى لا يتجمد الغاز أو يسبب التآكل في المراحل التالية."
+        "en": "An amine system strips out carbon dioxide and hydrogen sulphide, so the gas does not freeze or corrode what comes after.",
+        "ar": "يزيل محلول الأمين ثاني أكسيد الكربون وكبريتيد الهيدروجين، فلا يتجمد الغاز ولا تتآكل المراحل التالية."
       },
       "vars": [
         {
           "key": "co2_ppm",
-          "en": "Residual carbon dioxide",
-          "ar": "ثاني أكسيد الكربون المتبقي",
+          "en": "Residual CO₂",
+          "ar": "ثاني أكسيد الكربون",
           "unit": "ppm",
           "normal": 45,
           "min": 0,
@@ -65,8 +65,8 @@
         {
           "key": "amine_temp",
           "en": "Amine temperature",
-          "ar": "حرارة الأمين",
-          "unit": "C",
+          "ar": "حرارة محلول الأمين",
+          "unit": "°C",
           "normal": 42,
           "min": 30,
           "warn": 55,
@@ -76,7 +76,7 @@
       ],
       "short": {
         "en": "Acid gas",
-        "ar": "الأحماض"
+        "ar": "الغازات الحمضية"
       },
       "display": "co2_ppm"
     },
@@ -87,8 +87,8 @@
       "en": "Dehydration",
       "ar": "التجفيف",
       "desc": {
-        "en": "Molecular sieve beds remove the last of the water so ice will not form in the cold section.",
-        "ar": "تزيل مصافي الغربال الجزيئي ما تبقى من الماء حتى لا يتكون الجليد في القسم البارد."
+        "en": "Molecular sieve beds take out the last of the water, so no ice forms in the cold section.",
+        "ar": "تزيل المناخل الجزيئية آخر ما في الغاز من ماء، فلا يتكون جليد في القسم البارد."
       },
       "vars": [
         {
@@ -117,14 +117,14 @@
       "en": "Liquefaction",
       "ar": "الإسالة",
       "desc": {
-        "en": "The main cryogenic heat exchanger cools the gas until it turns to liquid, and its refrigerant pressure is the most sensitive point in the plant.",
-        "ar": "يبرّد المبادل الحراري القِري الرئيسي الغاز حتى يتحول إلى سائل ويُعد ضغط مبرّده أكثر النقاط حساسية في المصنع."
+        "en": "The main cryogenic heat exchanger cools the gas until it turns to liquid. The pressure of its refrigerant is the most sensitive point in the plant.",
+        "ar": "يبرد المبادل الحراري الرئيسي الغاز حتى يصير سائلا، وضغط وسيط التبريد فيه أكثر نقطة حساسية في المصنع."
       },
       "vars": [
         {
           "key": "mr_pressure",
           "en": "Refrigerant pressure",
-          "ar": "ضغط المبرّد",
+          "ar": "ضغط وسيط التبريد",
           "unit": "bar",
           "normal": 45,
           "min": 30,
@@ -136,7 +136,7 @@
           "key": "cold_box_temp",
           "en": "Cold box temperature",
           "ar": "حرارة الصندوق البارد",
-          "unit": "C",
+          "unit": "°C",
           "normal": -161,
           "min": -170,
           "warn": -150,
@@ -158,8 +158,8 @@
       "en": "Storage",
       "ar": "التخزين",
       "desc": {
-        "en": "Full containment tanks hold the liquid, and boil off gas is drawn back so the tank pressure stays within a safe band.",
-        "ar": "تحفظ خزانات الاحتواء الكامل السائل ويُسحب الغاز المتبخر منها حتى يبقى ضغط الخزان ضمن نطاق آمن."
+        "en": "Full containment tanks hold the liquid. The gas that boils off is drawn back, so the tank pressure stays in its safe band.",
+        "ar": "تحفظ خزانات الاحتواء الكامل السائل، ويسحب الغاز المتبخر منها ليبقى ضغطها في نطاقه الآمن."
       },
       "vars": [
         {
@@ -198,7 +198,7 @@
       "en": "Loading",
       "ar": "التحميل",
       "desc": {
-        "en": "Loading arms transfer the liquid to carriers at the jetty under a controlled rate.",
+        "en": "Loading arms pass the liquid to the carriers at the jetty at a controlled rate.",
         "ar": "تنقل أذرع التحميل السائل إلى الناقلات عند الرصيف بمعدل مضبوط."
       },
       "vars": [
@@ -206,7 +206,7 @@
           "key": "loading_rate",
           "en": "Loading rate",
           "ar": "معدل التحميل",
-          "unit": "m3/h",
+          "unit": "m³/h",
           "normal": 11000,
           "min": 0,
           "warn": 13500,
@@ -223,7 +223,7 @@
   ],
   "sis": {
     "en": "Safety instrumented system",
-    "ar": "نظام السلامة المزود بالأجهزة",
+    "ar": "نظام السلامة الآلي",
     "abbr": "SIS",
     "esd_en": "Emergency shutdown",
     "esd_ar": "الإيقاف الطارئ",
@@ -232,8 +232,8 @@
       "tank_pressure"
     ],
     "desc": {
-      "en": "The safety system watches the refrigerant pressure and the tank pressure, and on a high reading it trips an emergency shutdown that closes valves and routes gas to the flare so pressure falls safely.",
-      "ar": "يراقب نظام السلامة ضغط المبرّد وضغط الخزان وعند ارتفاع القراءة يشغّل إيقافًا طارئًا يغلق الصمامات ويوجه الغاز إلى الشعلة حتى يهبط الضغط بأمان."
+      "en": "The safety system watches the refrigerant pressure and the tank pressure. On a high reading it trips an emergency shutdown that closes the valves and sends the gas to the flare, so the pressure falls safely.",
+      "ar": "يراقب نظام السلامة ضغط وسيط التبريد وضغط الخزان، وإذا ارتفعت القراءة بدأ إيقافا طارئا يغلق الصمامات ويوجه الغاز إلى الشعلة، فينخفض الضغط بأمان."
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "name": "mirqab",
   "version": "1.0.0",
-  "description": "Mirqab is an open source LNG plant cyber range for Qatar, with a live process simulation, defensive controls mapped to IEC 62443, MITRE ATT&CK for ICS attack paths and NCSA incident playbooks, plus an MCP server.",
+  "description": "Mirqab is a cyber range for a liquefied natural gas plant in Qatar: a process simulation, defenses mapped to IEC 62443, attack paths from MITRE ATT&CK for ICS, response playbooks and an MCP server.",
   "type": "module",
   "bin": { "mirqab": "mcp/server.mjs" },
   "scripts": {

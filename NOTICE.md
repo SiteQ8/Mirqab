@@ -1,20 +1,19 @@
 # Notice
 
-Mirqab is an educational cyber range. The liquefaction plant it models is fictional and composite.
-It is not any real facility, it carries no operational parameters from any real plant and it must not
-be used to operate, harm or interfere with any industrial system. Use it to learn defensive
-engineering only.
+Mirqab is a cyber range for learning. The liquefaction plant in it is fictional: it is not any real facility and carries no operating data from one. Use it to learn how a plant is defended, never to operate, harm or interfere with an industrial system.
+
+Mirqab is independent work by Ali AlEnezi. It is not affiliated with, endorsed by or produced by the National Cyber Security Agency of Qatar or any other body.
 
 ## References
 
-Mirqab is built on public, authoritative material. The text in this project is original and bilingual.
+The range is built on public documents, and the text in it is our own.
 
-- National Cyber Security Agency of Qatar, National Information Assurance and incident material
-- NIST SP 800-82 Guide to Operational Technology Security
-- NIST SP 800-61 Computer Security Incident Handling Guide
-- ISA and IEC 62443 series for industrial automation and control systems security
+- National Cyber Security Agency of Qatar: the National Incident Management Framework, its guidelines on ransomware and denial of service, and the National Cyber Security Strategy 2024 to 2030
+- NIST SP 800-82, Guide to Operational Technology Security
+- NIST SP 800-61, incident response recommendations
+- ISA/IEC 62443 series for industrial automation and control systems security
 - MITRE ATT&CK for ICS
 
 ## Fonts
 
-Readex Pro is licensed under the SIL Open Font License, Version 1.1. See docs/fonts/OFL.txt.
+Readex Pro and Alexandria are licensed under the SIL Open Font License, Version 1.1. See docs/fonts/OFL.txt and docs/about/fonts/OFL.txt.

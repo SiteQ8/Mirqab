@@ -1,78 +1,65 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl" data-theme="dark">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'" />
-  <title>مرقاب Mirqab</title>
-  <meta name="description" content="مرقاب ميدان سيبراني مفتوح لمصنع افتراضي للغاز الطبيعي المسال في قطر. Mirqab is an open LNG plant cyber range for defenders of industrial control systems." />
-  <link rel="canonical" href="https://mirqab.3li.info/" />
-  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="مرقاب Mirqab" />
-  <meta property="og:description" content="An open LNG plant cyber range for Qatar. Set your defenses, launch an attack and watch the safety system decide the ending." />
-  <meta property="og:url" content="https://mirqab.3li.info/" />
-  <meta property="og:image" content="https://mirqab.3li.info/og.png" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <link rel="stylesheet" href="assets/fonts.css" />
-  <link rel="stylesheet" href="assets/styles.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <title>مرقاب | ميدان سيبراني للتدريب على حماية مصنع غاز مسال في قطر</title>
+  <meta name="description" content="ميدان سيبراني يتدرب فيه المدافعون على حماية مصنع غاز مسال افتراضي في قطر. A cyber range for learning to defend a fictional liquefied natural gas plant in Qatar.">
+  <meta name="author" content="Ali AlEnezi">
+  <meta name="theme-color" content="#5c0f2b">
+  <link rel="canonical" href="https://mirqab.3li.info/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Mirqab">
+  <meta property="og:title" content="مرقاب | Mirqab">
+  <meta property="og:description" content="A cyber range for a liquefied natural gas plant in Qatar: choose its defenses, launch an attack and see whether the safety system holds.">
+  <meta property="og:url" content="https://mirqab.3li.info/">
+  <meta property="og:image" content="https://mirqab.3li.info/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="assets/fonts.css">
+  <link rel="stylesheet" href="assets/styles.css">
+<link rel="stylesheet" href="about/guide.css">
 </head>
 <body>
-  <a class="skip" href="#main" data-t="skip">Skip to content</a>
+  <a class="skip" href="#main" data-t="skip">انتقل إلى المحتوى</a>
 
   <header class="masthead">
     <div class="wrap">
       <div class="mast-top">
         <div class="brand">
-          <svg class="mark" viewBox="0 0 48 48" aria-hidden="true" fill="none">
-            <path d="M8 44V20l4-3 4 3v-4l4-3 4 3V9l4-3 4 3v4l4-3 4 3v4l4 3v20z" fill="currentColor" opacity="0.16"/>
-            <path d="M10 44V21l3-2.2 3 2.2v-4.5l3-2.2 3 2.2V11l3-2.2 3 2.2v5l3-2.2 3 2.2V21l3 2.2V44" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
-            <circle cx="24" cy="30" r="3.4" stroke="currentColor" stroke-width="1.8"/>
-            <path d="M24 24.4v-3M24 39v-3M18.6 30h-3M32.4 30h-3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
-          </svg>
-          <span class="brand-names">
-            <span class="brand-ar">مرقاب</span>
-            <span class="brand-en">Mirqab</span>
-          </span>
+          <img src="favicon.svg" width="48" height="48" alt="">
+          <h1 id="app-name">مرقاب</h1>
+          <span id="alt-name" class="alt-name" lang="en" dir="ltr">Mirqab</span>
         </div>
         <div class="mast-tools">
-          <button class="btn-ghost" id="theme-toggle" type="button" aria-label="Switch theme">
-            <svg id="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4 12H2M22 12h-2M5 5l1.5 1.5M17.5 17.5 19 19M19 5l-1.5 1.5M6.5 17.5 5 19" stroke-linecap="round"/></svg>
-            <span id="theme-label">Dark</span>
+          <button class="btn icon-btn" id="theme-toggle" type="button" aria-label="المظهر الفاتح أو الداكن" title="المظهر الفاتح أو الداكن">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg>
           </button>
-          <button class="btn-ghost" id="lang-toggle" type="button" aria-label="Switch to Arabic">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.9 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.9-3.8-9S9.5 5.6 12 3z"/></svg>
-            <span id="lang-label">English</span>
-          </button>
+          <button type="button" class="btn sq-l" data-tour><span data-l="ar" lang="ar">جولة</span><span data-l="en" lang="en">Tour</span></button>
+          <button class="btn" id="lang-toggle" type="button" lang="en">English</button>
         </div>
       </div>
-      <p class="tagline" data-t="tagline">An LNG plant cyber range for Qatar</p>
-      <p class="mast-source" data-t="mast.source"></p>
-      <div class="mini" id="mini" hidden>
-        <span class="mini-dot" id="mini-dot"></span>
-        <span class="mini-label" data-t="mini.posture">Posture</span>
-        <span class="mini-value" id="mini-value"></span>
-        <span class="mini-extra" id="mini-extra" hidden></span>
-      </div>
+      <p class="tagline" data-t="tagline">ميدان سيبراني للتدريب على حماية مصنع غاز مسال في قطر</p>
+      <p class="mast-source" data-t="mast.source">تختار دفاعات المصنع، ثم تبدأ عليه هجوما وترى ما يحدث، ولكل دفاع متطلب يقابله في معيار IEC 62443، ولكل خطوة هجوم تقنية في إطار MITRE ATT&amp;CK، والاستجابة على مراحل الإطار الوطني لإدارة الحوادث في قطر.</p>
     </div>
-    <div class="crenellation" aria-hidden="true"></div>
+    <div class="wall" aria-hidden="true"></div>
   </header>
 
-  <nav class="tabs" aria-label="Sections" id="tabs-nav">
+  <nav class="tabs" aria-label="الأقسام" id="tabs-nav">
     <div class="wrap">
       <div class="tablist" role="tablist" id="tablist"></div>
+      <p class="mini" id="mini" aria-live="polite" hidden></p>
     </div>
   </nav>
 
-  <main id="main">
+  <main id="main" tabindex="-1">
     <div class="wrap">
-      <div id="boot" class="boot">...</div>
+      <p id="boot" class="boot" hidden></p>
       <noscript>
-        <div class="noscript">
-          <strong>مرقاب</strong> يحتاج إلى تفعيل جافاسكربت لعرض الميدان الحي.
-          <br />
-          Mirqab needs JavaScript enabled to run the live range.
-        </div>
+        <p class="boot">يحتاج الميدان إلى تفعيل JavaScript في المتصفح. The range needs JavaScript to run.</p>
       </noscript>
       <div id="panels" hidden></div>
     </div>
@@ -80,17 +67,37 @@
 
   <footer class="foot">
     <div class="wrap">
-      <span data-t="footer.license"></span>
-      <span>
-        <a id="foot-code" href="https://github.com/SiteQ8/Mirqab" data-t="about.code">Source code</a>
-        <span class="dot"> &middot; </span>
-        <a id="foot-fw" href="#" target="_blank" rel="noopener" data-t="footer.framework">NCSA incident framework</a>
-        <span class="dot"> &middot; </span>
+      <p data-t="footer.license">الأداة برخصة MIT، والمعايير والأطر المذكورة فيها ملك لأصحابها.</p>
+      <p class="foot-links">
+        <a class="sq-l" href="about/"><span data-l="ar" lang="ar">مرقاب والكتاب</span><span data-l="en" lang="en">Mirqab and the book</span></a>
+        <a id="foot-code" href="https://github.com/SiteQ8/Mirqab" data-t="about.code">الشيفرة على GitHub</a>
+        <a id="foot-fw" href="#" target="_blank" rel="noopener" data-t="footer.framework">الإطار الوطني لإدارة الحوادث</a>
         <span id="foot-ver"></span>
-      </span>
+      </p>
     </div>
   </footer>
 
   <script type="module" src="assets/app.js"></script>
+<!-- guide -->
+<dialog class="sq sq-tour" id="sq-tour" aria-label="جولة في الأداة | A tour of the tool">
+  <div class="sq-ring" aria-hidden="true"></div>
+  <div class="sq-card">
+    <p class="sq-n"></p>
+    <div aria-live="polite">
+      <div class="sq-step" data-at="#launch" hidden><h2><span data-l="ar" lang="ar" dir="rtl">الهجمات الأربعة</span><span data-l="en" lang="en" dir="ltr">The four attacks</span></h2><p><span data-l="ar" lang="ar" dir="rtl">اختر هجوما وابدأه، فيمضي خطوة بعد خطوة حتى يوقفه دفاع أو يصل إلى المصنع.</span><span data-l="en" lang="en" dir="ltr">Choose one and launch it. It moves a step at a time until a defense stops it or it reaches the plant.</span></p></div>
+      <div class="sq-step" data-at="#plant" hidden><h2><span data-l="ar" lang="ar" dir="rtl">المصنع</span><span data-l="en" lang="en" dir="ltr">The plant</span></h2><p><span data-l="ar" lang="ar" dir="rtl">ست وحدات بترتيب مرور الغاز فيها، والمقياس تحت كل قراءة يبين النطاق الآمن وحد الإيقاف.</span><span data-l="en" lang="en" dir="ltr">Six units in the order the gas passes through them. The scale under each reading marks the safe band and the trip point.</span></p></div>
+      <div class="sq-step" data-at="#sis" hidden><h2><span data-l="ar" lang="ar" dir="rtl">نظام السلامة والشعلة</span><span data-l="en" lang="en" dir="ltr">The safety system and the flare</span></h2><p><span data-l="ar" lang="ar" dir="rtl">إذا بلغ الضغط حد الإيقاف أوقف نظام السلامة المصنع وأحرق الغاز في الشعلة.</span><span data-l="en" lang="en" dir="ltr">When the pressure reaches its trip point, the safety system stops the plant and burns the gas at the flare.</span></p></div>
+      <div class="sq-step" data-at="#tab-defenses" hidden><h2><span data-l="ar" lang="ar" dir="rtl">الدفاعات</span><span data-l="en" lang="en" dir="ltr">The defenses</span></h2><p><span data-l="ar" lang="ar" dir="rtl">خمسة عشر دفاعا لكل منها ثمن، والميزانية لا تكفي إلا لبعضها.</span><span data-l="en" lang="en" dir="ltr">Fifteen defenses, each with a cost, and a budget that covers only some of them.</span></p></div>
+      <div class="sq-step" data-at="#tab-glossary" hidden><h2><span data-l="ar" lang="ar" dir="rtl">المسرد</span><span data-l="en" lang="en" dir="ltr">The glossary</span></h2><p><span data-l="ar" lang="ar" dir="rtl">معاني المصطلحات الواردة هنا، من وحدة التحكم إلى الغاز المتبخر.</span><span data-l="en" lang="en" dir="ltr">What the terms used here mean, from a controller to boil off gas.</span></p></div>
+    </div>
+    <div class="sq-go">
+      <button type="button" class="sq-btn" data-next><span class="more"><span data-l="ar" lang="ar" dir="rtl">التالي</span><span data-l="en" lang="en" dir="ltr">Next</span></span><span class="last"><span data-l="ar" lang="ar" dir="rtl">إنهاء</span><span data-l="en" lang="en" dir="ltr">Done</span></span></button>
+      <button type="button" class="sq-text" data-back><span data-l="ar" lang="ar" dir="rtl">السابق</span><span data-l="en" lang="en" dir="ltr">Back</span></button>
+      <button type="button" class="sq-text" data-end><span data-l="ar" lang="ar" dir="rtl">إنهاء الجولة</span><span data-l="en" lang="en" dir="ltr">End the tour</span></button>
+    </div>
+  </div>
+</dialog>
+<script src="about/guide.js" data-key="mirqab-notice" defer></script>
+<!-- /guide -->
 </body>
 </html>

@@ -1,81 +1,54 @@
-<div align="center">
+<!-- logo -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/about/logo-dark.svg">
+    <img src="docs/about/logo.svg" height="84" alt="Mirqab">
+  </picture>
+</p>
+<!-- /logo -->
 
-# مرقاب &middot; Mirqab
+# Mirqab | مرقاب
 
-**An open source LNG plant cyber range for Qatar**
+A cyber range for a fictional liquefied natural gas plant in Qatar. You spend a limited budget on defenses, launch an attack and follow it from the first stolen password to the process itself. If it gets that far, the safety system stops the plant and burns the gas at the flare, unless the attacker has disabled it first. It runs in the browser in Arabic and English, and comes with an MCP server.
 
-ميدان سيبراني مفتوح المصدر لمصنع غاز طبيعي مسال في قطر
+ميدان سيبراني لمصنع غاز مسال افتراضي في قطر، تصرف فيه ميزانية محدودة على الدفاعات، ثم تبدأ هجوما وتتبعه من أول كلمة مرور مسروقة إلى عمل المصنع نفسه، فإن وصل أوقف نظام السلامة المصنع وأحرق الغاز في الشعلة، إلا إذا سبقه المهاجم وعطله.
 
-[**Open the live range &rarr; mirqab.3li.info**](https://mirqab.3li.info/)
+Open it at **https://mirqab.3li.info**
 
-</div>
+![The range in Arabic after the safety system stopped the plant and lit the flare](media/range-ar.png)
 
----
+## The plant
 
-## What this is
+Gas arrives from the field, is cleaned and dried, turned into liquid at 161 degrees below zero, stored and loaded onto carriers. The range shows one reading for each of the six units on a scale with its safe band, its warning level and its trip point.
 
-Mirqab is a browser based cyber range for defenders of operational technology. It shows a fictional
-liquefied natural gas plant as a live process, lets you spend a limited budget on defensive controls,
-then launches realistic attacks and shows you the ending your defenses earned. The safety instrumented
-system is a first class character: in most scenarios it trips the plant to a safe state even when the
-attacker gets in, and only a specific safety focused attack can defeat it and cause a loss of
-containment.
+The safety system watches two of them, the refrigerant pressure in liquefaction and the pressure of the storage tank. When either reaches its trip point it closes the valves and sends the gas to the flare.
 
-Everything is bilingual in Arabic and English, works offline as static files and ships with a Model
-Context Protocol server so an AI assistant can teach from the same model.
+## The attacks
 
-مرقاب ميدان سيبراني في المتصفح للمدافعين عن أنظمة التشغيل الصناعية يعرض مصنعاً افتراضياً للغاز الطبيعي
-المسال كعملية حية ثم يتيح لك إنفاق ميزانية محدودة على ضوابط دفاعية ثم يطلق هجمات واقعية ويظهر لك النهاية
-التي حققتها دفاعاتك. نظام الأمان المجهز هو بطل القصة لأنه في معظم السيناريوهات يوقف المصنع إلى حالة آمنة
-حتى لو دخل المهاجم ولا يستطيع كسره إلا هجوم واحد يستهدف الأمان نفسه فيؤدي إلى فقد الاحتواء.
+| Attack | How it moves | How it ends with no defenses |
+| --- | --- | --- |
+| Remote access to the cold box | A contractor's credentials, the business network, an operator console, the cooling | The safety system stops the plant |
+| Going for the safety system | An engineer's mail, the engineering workstation, the safety controller, the pressure | Gas is released |
+| False readings in the control room | The historian, the values on the screen, the tank pressure | The safety system stops the plant |
+| Ransomware at operations | A phishing message, the operations servers | The control room goes blind |
 
-## The name
+They have fifteen steps between them, each tied to its technique in MITRE ATT&CK for ICS. A release happens only in the second one, and any one of the five defenses on its path prevents it.
 
-A **mirqab** is the lookout instrument the watchman raised to his eye on the towers of Qatar's old
-forts to scan the desert and the sea for what was coming. The plant is your coast to watch. From the
-mirqab you see the threat approach across the kill chain, and you decide what to defend.
+## The defenses
 
-المرقاب هو أداة الرصد التي كان الحارس يرفعها إلى عينه فوق أبراج القلاع القطرية القديمة ليمسح الصحراء
-والبحر بحثاً عما هو قادم. المصنع هو ساحلك الذي تراقبه فمن المرقاب ترى التهديد يقترب عبر سلسلة الهجوم ثم
-تقرر ما الذي تدافع عنه.
+There are fifteen, from mail filtering to a physical key on the safety controller. Each has a cost, a level in the network and the IEC 62443 requirement it answers. The budget is 70 points and all of them together cost 133, so the choice is always about what to leave out.
 
-## Features
+![Choosing defenses in English against the budget](media/defenses-en.png)
 
-- A live plant schematic with six process units, real variable bands and a safety system that arms, trips or is defeated in front of you
-- A defense budget that is smaller than the full catalog, so every choice is a tradeoff
-- Four scenarios whose steps map to MITRE ATT&CK for ICS techniques, including a TRITON style attack on the safety system
-- Outcomes that follow engineering logic: contained, safe trip, disruption or a loss of containment
-- An incident playbook for each scenario aligned to the NCSA phases and the two hour critical report
-- A Purdue model view with the seven IEC 62443 foundational requirements
-- A bilingual OT and ICS glossary
-- A dark heritage theme by default and a light theme, full keyboard access and a strict Content Security Policy
-- A zero dependency MCP server that exposes the whole model as read only tools
+## The response
 
-## Screenshots
+Every attack has a playbook in the phases of Qatar's National Incident Management Framework: prepare, detect and report, assess and triage, contain, eradicate, recover, and after the incident. A critical incident is reported to the National Cyber Security Agency within two hours.
 
-<div align="center">
-
-![The live range with the plant schematic](media/range-dark.png)
-
-![Choosing defensive controls against the budget](media/defenses-dark.png)
-
-![A loss of containment when the safety system is defeated](media/release.png)
-
-</div>
+![Gas is released when the safety system is defeated](media/release-en.png)
 
 ## The MCP server
 
-Mirqab ships an MCP server so any assistant that speaks the Model Context Protocol can read the plant,
-the controls, the attack paths and the playbooks, and can run the same planner the site uses. It has no
-dependencies and it is read only.
-
-Run it directly from the repository:
-
-```
-npx -y github:SiteQ8/Mirqab
-```
-
-Point your MCP client at that command:
+A read-only server over stdio, with no dependencies. A client that supports MCP can read the plant, the defenses, the attacks and the playbooks, and try any set of defenses with the engine the site uses.
 
 ```json
 {
@@ -88,61 +61,98 @@ Point your MCP client at that command:
 }
 ```
 
-### Tools
+From a clone, run `node mcp/server.mjs`. To try it without a client, run `node mcp/server.mjs --selftest`.
 
 | Tool | What it returns |
 | --- | --- |
-| `overview` | What the range is, its counts and the training disclaimer |
-| `list_units` | The six process units, their variable bands and the safety system |
-| `list_zones` | The Purdue levels and the seven IEC 62443 foundational requirements |
-| `list_controls` | The defensive controls with level, requirement, cost and what they block or detect |
-| `list_scenarios` | The scenarios with a short summary of each kill chain |
-| `get_scenario` | One scenario in full with every step, its MITRE technique, the lesson and the playbook |
-| `plan_defense` | Run a scenario against chosen controls and get each step state and the outcome |
-| `assess_posture` | Budget spent, coverage and how many attacks a set of controls stops |
-| `glossary` | The OT and ICS glossary, with an optional query in Arabic or English |
-| `sources` | The authoritative sources behind the range |
+| `overview` | What the range is, its counts and the training notice |
+| `list_units` | The six units, their readings with safe bands, and the safety system |
+| `list_zones` | The levels of the network and the seven IEC 62443 foundational requirements |
+| `list_controls` | The defenses with level, requirement, cost and what they block, detect or restore |
+| `list_scenarios` | The attacks, with a short summary of each |
+| `get_scenario` | One attack in full: every step, its ATT&CK technique, the lesson and the playbook |
+| `plan_defense` | One attack against the defenses you pass, with the state of each step and the outcome |
+| `assess_posture` | The budget spent, the coverage, and how many attacks a set of defenses stops |
+| `glossary` | The glossary of 22 terms, with an optional search in Arabic or English |
+| `sources` | The sources behind the range |
 
-## Run locally
+## Work on it
 
-Requirements: Node 18 or newer.
+Node 18 or newer, and no packages to install.
 
 ```
 git clone https://github.com/SiteQ8/Mirqab.git
 cd Mirqab
-npm run build       # assemble docs/data/bundle.json from data/src
-npm test            # run the full test suite
-npm run preflight   # build, test and check the site is release ready
-```
-
-Serve the site with any static server from the `docs` folder, for example:
-
-```
+npm run build       # data/src to docs/data/bundle.json, with cross-checks
+npm test            # data, engine, wording, page and MCP tests
+npm run preflight   # build check, tests and release checks in one go
 python3 -m http.server 8000 --directory docs
 ```
 
-## How it is built
+The words and the numbers are in `data/src`, the engine that the site and the MCP server share is `docs/assets/core.js`, and `docs/assets/app.js` draws the page. The site is plain HTML, CSS and JavaScript with no framework, no tracking and no request to any other site.
 
-- `data/src` holds the plant, zones, controls, scenarios, incident phases, glossary and every bilingual string
-- `scripts/build.mjs` assembles those into `docs/data/bundle.json` and cross checks every reference
-- `docs/assets/core.js` is the pure engine, shared by the site and the MCP server
-- `docs/assets/app.js` renders the site and drives the live simulation
-- `mcp/server.mjs` is the MCP server
-- `test` enforces the data model, the engine outcomes, the Arabic writing rules, the Content Security Policy and the MCP contract
+## The name
+
+A mirqab is the instrument a watchman looked through from the old forts of Qatar.
 
 ## Sources
 
-- National Cyber Security Agency of Qatar, National Information Assurance and incident material
-- NIST SP 800-82 Guide to Operational Technology Security
-- NIST SP 800-61 Computer Security Incident Handling Guide
-- ISA and IEC 62443 series for industrial automation and control systems security
+- National Cyber Security Agency of Qatar: the National Incident Management Framework, the guidelines on ransomware and on distributed denial of service attacks, and the National Cyber Security Strategy 2024 to 2030
+- NIST SP 800-82 Rev 3, Guide to Operational Technology Security
+- NIST SP 800-61 Rev 3, Incident Response Recommendations and Considerations
+- ISA/IEC 62443 series for industrial automation and control systems security
 - MITRE ATT&CK for ICS
 
-## Disclaimer
+The links are in the About tab of the site and in `data/src/sources.json`.
 
-The plant is fictional and composite. It is not any real facility and it carries no operational detail
-from any real plant. Mirqab is for learning defensive engineering only. See NOTICE.md.
+## Limits
+
+The plant is fictional and stands for no real facility. The attack paths carry no operational detail that could help an attacker. Mirqab is independent work for learning: it is not affiliated with or endorsed by the National Cyber Security Agency, and it does not replace its framework. See [NOTICE.md](NOTICE.md).
+
+<!-- about -->
+## The author and the book
+
+<a href="https://cyberingulf.3li.info/"><img src="docs/about/books-en.webp" width="360" align="right" alt="The two books standing side by side, the English textbook in front and the Arabic reference behind it"></a>
+
+Mirqab is by [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait who leads security architecture at one of the largest financial institutions in the country and chairs cybersecurity risk committees in the financial sector in Kuwait and the Arabian Gulf.
+
+Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). When the details of a new attack on an energy plant are published, its steps go into the range and the defenses are tried against them. The chapter then names the ones that held. It adds:
+
+- An attack on the safety system itself, as in the Triton case, and the five defenses that would each have stopped it here (chapter 2, Threat Actors and Landmark Incidents)
+- Where each defense sits in the levels of a plant network, from office mail to the key on the safety controller (chapter 11, Security Architecture in Practice)
+- An attack the reader follows step by step, from a message to an engineer to the liquefaction unit (chapter 14, Critical Infrastructure and Operational Technology)
+- The phases of Qatar’s national incident framework, with a critical incident reported within two hours (chapter 19, Security Operations, Threat Intelligence and Incident Response)
+
+The [About page](https://mirqab.3li.info/about/en/) shows where each of these lands in the book.
+
+<br clear="both">
+
+<div dir="rtl">
+
+## عن الأداة والكتاب
+
+<a href="https://gulfcyber.3li.info/"><img src="docs/about/books-ar.webp" width="360" align="left" alt="الكتابان واقفان جنبا إلى جنب، المرجع العربي في الأمام والكتاب الإنجليزي خلفه"></a>
+
+مرقاب ميدان سيبراني لمصنع غاز مسال افتراضي في قطر، يختار فيه المتدرب الدفاعات، ثم يرى هل توقف الهجوم قبل أن يصل إلى الغاز.
+
+أعدها [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات يقود هندسة الأمن في إحدى كبرى المؤسسات المالية في الكويت، ويرأس لجانا لمخاطر الأمن السيبراني في القطاع المالي في الكويت والخليج العربي.
+
+تستخدم معلومات الأداة في تحديث كتابه [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/).
+
+حين تنشر تفاصيل هجوم جديد على منشأة طاقة تضاف خطواته إلى الميدان وتجرب عليه الدفاعات، ثم يذكر الفصل ما صمد منها.
+
+- استهداف نظام السلامة نفسه كما حدث في هجوم Triton، والدفاعات الخمسة التي يكفي أي منها لصده (الفصل 2، التهديدات والمهاجمون)
+- هجوم يتتبعه القارئ خطوة خطوة، من رسالة إلى أحد المهندسين إلى وحدة الإسالة (الفصل 12، أمن الأنظمة الصناعية وإنترنت الأشياء)
+- موضع كل دفاع من مستويات شبكة المصنع، من بريد الموظفين إلى مفتاح وحدة السلامة (الفصل 13، المعمارية الأمنية)
+- مراحل الإطار الوطني لإدارة الحوادث في قطر، والإبلاغ عن الحادثة الحرجة خلال ساعتين (الفصل 15، الاستجابة للحوادث والتحقيق الرقمي)
+
+في [صفحة عن الأداة](https://mirqab.3li.info/about/) موضع كل إضافة من فصول الكتاب.
+
+<br clear="both">
+
+</div>
+<!-- /about -->
 
 ## License
 
-MIT. Copyright (c) 2026 Ali AlEnezi. See LICENSE.
+MIT. See [LICENSE](LICENSE).

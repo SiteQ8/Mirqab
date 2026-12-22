@@ -26,15 +26,16 @@ export function walk(rel, exts) {
 
 const PLACEHOLDER = /\{[^}]*\}/g;
 
-// Arabic writing rules: one period at the end only, no Latin or Arabic punctuation mid sentence,
-// and any Latin token must be an acronym or number (start uppercase or digit).
+// The Arabic of the site: a full stop only at the end, commas against the word before them and one space
+// after, no semicolon, no diacritics, and Latin words only as names, acronyms or numbers.
 export function arabicProblems(ar) {
-  const s = String(ar).replace(PLACEHOLDER, '');
+  const s = String(ar).replace(PLACEHOLDER, '0');
   const probs = [];
-  const periods = (s.match(/\./g) || []).length;
+  const periods = (s.match(/\.(?!\d)/g) || []).length;
   if (periods > 1 || (periods === 1 && !s.trim().endsWith('.'))) probs.push('mid-sentence period');
-  if (/[\u060c\u061b]/.test(s)) probs.push('arabic comma or semicolon');
-  if (/[,;:]/.test(s)) probs.push('latin punctuation');
+  if (/\u061b|\s\u060c|\u060c(?!\s)|\u060c\s\s/.test(s)) probs.push('comma spacing or a semicolon');
+  if (/[,;]/.test(s)) probs.push('latin punctuation');
+  if (/[\u064b-\u0652\u0670]/.test(s)) probs.push('diacritics');
   for (const tok of s.match(/[A-Za-z][A-Za-z0-9/&+-]*/g) || []) {
     if (!/^[A-Z0-9]/.test(tok)) probs.push(`lowercase latin token: ${tok}`);
   }

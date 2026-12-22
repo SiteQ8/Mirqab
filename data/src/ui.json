@@ -1,14 +1,14 @@
 {
   "tagline": {
-    "en": "An LNG plant cyber range for Qatar",
-    "ar": "ميدان سيبراني لمصنع الغاز الطبيعي المسال في قطر"
+    "en": "A cyber range for a liquefied natural gas plant in Qatar",
+    "ar": "ميدان سيبراني للتدريب على حماية مصنع غاز مسال في قطر"
   },
   "mast.source": {
-    "en": "A training range for defending industrial control systems, grounded in NCSA, IEC 62443 and MITRE ATT&CK for ICS",
-    "ar": "ميدان تدريب للدفاع عن أنظمة التحكم الصناعية مبني على الوكالة الوطنية للأمن السيبراني ومعيار IEC 62443 وإطار MITRE ATT&CK"
+    "en": "Choose the plant's defenses, launch an attack on it and see what happens. Every defense answers a requirement of IEC 62443, every attack step is a technique from MITRE ATT&CK for ICS, and the response follows Qatar's National Incident Management Framework.",
+    "ar": "تختار دفاعات المصنع، ثم تبدأ عليه هجوما وترى ما يحدث، ولكل دفاع متطلب يقابله في معيار IEC 62443، ولكل خطوة هجوم تقنية في إطار MITRE ATT&CK، والاستجابة على مراحل الإطار الوطني لإدارة الحوادث في قطر."
   },
   "skip": {
-    "en": "Skip to content",
+    "en": "Skip to the content",
     "ar": "انتقل إلى المحتوى"
   },
   "tabs.label": {
@@ -39,101 +39,117 @@
     "en": "العربية",
     "ar": "English"
   },
-  "lang.switchLabel": {
-    "en": "Switch to Arabic",
-    "ar": "التبديل إلى الإنجليزية"
-  },
-  "common.of": {
-    "en": "of",
-    "ar": "من"
-  },
-  "mini.posture": {
-    "en": "Posture",
-    "ar": "الجاهزية"
+  "theme.label": {
+    "en": "Light or dark",
+    "ar": "المظهر الفاتح أو الداكن"
   },
   "mini.safe": {
-    "en": "{n} of {total} attacks stopped",
-    "ar": "{n} من {total} هجمات موقوفة"
+    "en": "Your defenses stop {n} of {total} attacks",
+    "ar": "دفاعاتك توقف {n} من {total} هجمات"
   },
   "mini.setDefenses": {
-    "en": "Set your defenses to begin",
-    "ar": "حدد دفاعاتك للبدء"
+    "en": "No defenses chosen yet",
+    "ar": "لم تختر دفاعات بعد"
+  },
+  "mini.release": {
+    "en": "A gas release is still possible.",
+    "ar": "ما زال تسرب الغاز ممكنا."
   },
   "range.title": {
     "en": "The plant",
     "ar": "المصنع"
   },
   "range.intro": {
-    "en": "Watch the process live, launch an attack and see whether your defenses and the safety system hold.",
-    "ar": "راقب العملية حية وأطلق هجومًا وشاهد هل تصمد دفاعاتك ونظام السلامة."
+    "en": "Launch an attack and see how far it gets, and whether the safety system holds when your defenses do not.",
+    "ar": "ابدأ هجوما لترى إلى أين يصل، وهل يصمد نظام السلامة إذا تجاوز المهاجم دفاعاتك."
   },
   "range.pick": {
-    "en": "Choose a scenario",
-    "ar": "اختر سيناريو"
+    "en": "Attack",
+    "ar": "الهجوم"
   },
   "range.launch": {
-    "en": "Launch attack",
-    "ar": "أطلق الهجوم"
+    "en": "Launch the attack",
+    "ar": "ابدأ الهجوم"
   },
-  "range.stop": {
-    "en": "Stop",
-    "ar": "أوقف"
+  "range.skip": {
+    "en": "Skip to the outcome",
+    "ar": "إلى النتيجة"
   },
   "range.reset": {
-    "en": "Reset the plant",
-    "ar": "أعد ضبط المصنع"
-  },
-  "range.running": {
-    "en": "Attack in progress",
-    "ar": "الهجوم جارٍ"
+    "en": "Start over",
+    "ar": "من البداية"
   },
   "range.idle": {
     "en": "Plant steady",
     "ar": "المصنع مستقر"
   },
-  "range.flare": {
-    "en": "Flare",
-    "ar": "الشعلة"
-  },
-  "range.tickLabel": {
-    "en": "Elapsed",
-    "ar": "المنقضي"
-  },
   "range.defensesHint": {
-    "en": "You have not set any defenses, so open the Defenses tab first.",
-    "ar": "لم تحدد أي دفاعات لذا افتح تبويب الدفاعات أولًا."
+    "en": "You have not chosen any defenses. Launch the attack to see the plant without them, or choose some first.",
+    "ar": "لم تختر أي دفاع بعد، فابدأ الهجوم لترى المصنع بلا دفاعات، أو اختر دفاعاتك أولا."
+  },
+  "range.toDefenses": {
+    "en": "Choose defenses",
+    "ar": "اختر الدفاعات"
   },
   "range.activeControls": {
     "en": "Defenses in place",
-    "ar": "الدفاعات القائمة"
+    "ar": "الدفاعات المختارة"
   },
   "range.none": {
-    "en": "none",
-    "ar": "لا شيء"
+    "en": "None",
+    "ar": "لا يوجد"
+  },
+  "scale.safe": {
+    "en": "Safe band",
+    "ar": "النطاق الآمن"
+  },
+  "scale.warn": {
+    "en": "Warning",
+    "ar": "تحذير"
+  },
+  "scale.trip": {
+    "en": "Trip point and above",
+    "ar": "حد الإيقاف وما فوقه"
   },
   "sis.title": {
     "en": "Safety system",
     "ar": "نظام السلامة"
   },
   "sis.armed": {
-    "en": "Armed",
-    "ar": "مسلّح"
+    "en": "Ready",
+    "ar": "جاهز"
   },
   "sis.disabled": {
     "en": "Disabled",
-    "ar": "معطّل"
+    "ar": "معطل"
   },
   "sis.tripped": {
-    "en": "Tripped",
-    "ar": "مُفعَّل"
+    "en": "Stopped the plant",
+    "ar": "أوقف المصنع"
   },
   "sis.guarding": {
-    "en": "Guards the refrigerant and tank pressure",
-    "ar": "يحمي ضغط المبرّد وضغط الخزان"
+    "en": "Watches the refrigerant pressure and the tank pressure",
+    "ar": "يراقب ضغط وسيط التبريد وضغط الخزان"
+  },
+  "flare.title": {
+    "en": "Flare",
+    "ar": "الشعلة"
+  },
+  "flare.idle": {
+    "en": "Standing by",
+    "ar": "جاهزة"
+  },
+  "flare.lit": {
+    "en": "Burning off gas",
+    "ar": "تحرق الغاز"
+  },
+  "flare.note": {
+    "en": "Burns the gas when the plant is stopped in an emergency",
+    "ar": "يحرق فيها الغاز عند الإيقاف الطارئ"
   },
   "status.normal": {
     "en": "Normal",
-    "ar": "طبيعي"
+    "ar": "وضع طبيعي"
   },
   "status.warning": {
     "en": "Warning",
@@ -144,136 +160,132 @@
     "ar": "إيقاف آمن"
   },
   "status.release": {
-    "en": "Loss of containment",
-    "ar": "فقدان الاحتواء"
+    "en": "Gas release",
+    "ar": "تسرب الغاز"
   },
   "status.disruption": {
-    "en": "Operations blind",
-    "ar": "العمليات معماة"
+    "en": "Control room blind",
+    "ar": "غرفة التحكم بلا شاشات"
   },
   "status.normalMsg": {
     "en": "The plant is running within its safe limits.",
     "ar": "يعمل المصنع ضمن حدوده الآمنة."
   },
   "status.warningMsg": {
-    "en": "A reading is leaving its safe band so the operator should act.",
-    "ar": "تخرج إحدى القراءات عن نطاقها الآمن لذا ينبغي للمشغّل أن يتصرف."
+    "en": "A reading is leaving its safe band, and the operator should act.",
+    "ar": "خرجت إحدى القراءات عن نطاقها الآمن، وعلى المشغل أن يتدخل."
   },
   "status.tripMsg": {
-    "en": "The safety system tripped and brought the unit to a safe state, so there was no release.",
-    "ar": "شغّل نظام السلامة الإيقاف ونقل الوحدة إلى حالة آمنة فلم يحدث تسرب."
+    "en": "The safety system brought the plant to a safe stop and sent the gas to the flare, so nothing was released.",
+    "ar": "أوقف نظام السلامة المصنع إيقافا آمنا ووجه الغاز إلى الشعلة، فلم يتسرب شيء."
   },
   "status.releaseMsg": {
-    "en": "The safety system was disabled and the pressure passed its limit, so containment was lost.",
-    "ar": "عُطّل نظام السلامة وتجاوز الضغط حده فضاع الاحتواء."
+    "en": "The safety system was disabled and the pressure passed its limit, so gas escaped.",
+    "ar": "عطل المهاجم نظام السلامة، ثم تجاوز الضغط حده، فتسرب الغاز."
   },
   "status.disruptionMsg": {
-    "en": "Operations lost its wider view, yet local control kept the process safe.",
-    "ar": "فقدت العمليات رؤيتها الأوسع ومع ذلك أبقى التحكم المحلي العملية آمنة."
+    "en": "The control room lost its screens, and local control kept the process safe.",
+    "ar": "فقدت غرفة التحكم شاشاتها، وأبقى التحكم المحلي العملية آمنة."
   },
   "kill.title": {
     "en": "Attack path",
     "ar": "مسار الهجوم"
   },
   "kill.blocked": {
-    "en": "Blocked",
-    "ar": "محجوب"
+    "en": "Stopped",
+    "ar": "موقوفة"
   },
   "kill.detected": {
     "en": "Detected",
-    "ar": "مكشوف"
+    "ar": "مكشوفة"
   },
   "kill.open": {
     "en": "Succeeded",
-    "ar": "نجح"
+    "ar": "نجحت"
   },
   "kill.pending": {
     "en": "Not reached",
-    "ar": "لم يُبلغ"
+    "ar": "لم تبدأ"
   },
   "kill.blockedBy": {
-    "en": "Blocked by",
-    "ar": "حجبه"
+    "en": "Stopped by",
+    "ar": "أوقفها"
   },
   "kill.detectedBy": {
     "en": "Detected by",
-    "ar": "كشفه"
+    "ar": "كشفها"
   },
   "kill.technique": {
-    "en": "Technique",
-    "ar": "الأسلوب"
-  },
-  "kill.inspiration": {
-    "en": "Inspired by",
-    "ar": "مستوحى من"
+    "en": "ATT&CK technique",
+    "ar": "التقنية في ATT&CK"
   },
   "outcome.title": {
     "en": "Outcome",
     "ar": "النتيجة"
   },
   "outcome.contained": {
-    "en": "Attack contained",
-    "ar": "احتُوي الهجوم"
+    "en": "Attack stopped",
+    "ar": "توقف الهجوم"
   },
   "outcome.safeTrip": {
     "en": "Safe shutdown",
     "ar": "إيقاف آمن"
   },
   "outcome.release": {
-    "en": "Loss of containment",
-    "ar": "فقدان الاحتواء"
+    "en": "Gas release",
+    "ar": "تسرب الغاز"
   },
   "outcome.disruption": {
     "en": "Operations disrupted",
-    "ar": "اضطراب في العمليات"
+    "ar": "تعطل التشغيل"
   },
   "outcome.containedMsg": {
-    "en": "Your defenses stopped the attack before it reached the process.",
-    "ar": "أوقفت دفاعاتك الهجوم قبل أن يبلغ العملية."
+    "en": "Your defenses stopped the attack before it touched the process.",
+    "ar": "أوقفت دفاعاتك الهجوم قبل أن يمس عمل المصنع."
   },
   "outcome.safeTripMsg": {
-    "en": "The attack reached the process, yet the safety system tripped and prevented a release.",
-    "ar": "بلغ الهجوم العملية ومع ذلك شغّل نظام السلامة الإيقاف ومنع التسرب."
+    "en": "The attack reached the process, and the safety system stopped the plant before any gas escaped.",
+    "ar": "وصل الهجوم إلى عمل المصنع، فأوقفه نظام السلامة قبل أن يتسرب الغاز."
   },
   "outcome.releaseMsg": {
-    "en": "The attack disabled the safety system and drove the pressure past its limit.",
-    "ar": "عطّل الهجوم نظام السلامة ودفع الضغط فوق حده."
+    "en": "The attack disabled the safety system, then drove the pressure past its limit.",
+    "ar": "عطل الهجوم نظام السلامة، ثم رفع الضغط فوق حده."
   },
   "outcome.disruptionMsg": {
-    "en": "The attack blinded operations, and clean backups are what bring it back.",
-    "ar": "أعمى الهجوم العمليات والنسخ الاحتياطية النظيفة هي ما يعيدها."
+    "en": "The attack blinded the control room, and only clean backups bring it back.",
+    "ar": "أعمى الهجوم غرفة التحكم، ولا تعود إلا من نسخ احتياطية سليمة."
   },
   "outcome.detected": {
-    "en": "Your monitoring detected the intrusion along the way.",
-    "ar": "كشفت مراقبتك التسلل في أثناء الطريق."
+    "en": "Your monitoring saw the attacker on the way.",
+    "ar": "رصدت المراقبة المهاجم وهو في الطريق."
   },
   "outcome.undetected": {
-    "en": "Nothing you deployed detected the intrusion.",
-    "ar": "لم يكشف أي مما نشرته التسلل."
+    "en": "The attacker passed and none of your defenses noticed.",
+    "ar": "مر المهاجم ولم ترصده أي من دفاعاتك."
   },
   "outcome.lesson": {
-    "en": "Lesson",
-    "ar": "الدرس"
+    "en": "The lesson",
+    "ar": "الدرس المستفاد"
   },
   "outcome.harden": {
-    "en": "Add the missing control",
-    "ar": "أضف الضابط الناقص"
+    "en": "Add what was missing",
+    "ar": "أضف ما كان ينقصك"
   },
   "playbook.title": {
-    "en": "Incident response",
-    "ar": "الاستجابة للحادث"
+    "en": "Responding to the incident",
+    "ar": "الاستجابة للحادثة"
   },
   "playbook.note": {
-    "en": "The phases follow the NCSA National Incident Management Framework.",
-    "ar": "تتبع المراحل الإطار الوطني لإدارة الحوادث الصادر عن الوكالة الوطنية للأمن السيبراني."
+    "en": "The phases of Qatar's National Incident Management Framework, what to do in each, and when a critical incident is reported.",
+    "ar": "مراحل الإطار الوطني لإدارة الحوادث في قطر، وما تفعله في كل منها، ومتى تبلغ عن الحادثة الحرجة."
   },
   "def.title": {
     "en": "Your defenses",
     "ar": "دفاعاتك"
   },
   "def.intro": {
-    "en": "Spend a limited budget on the controls that block the attack paths, then take them into the range.",
-    "ar": "أنفق ميزانية محدودة على الضوابط التي تحجب مسارات الهجوم ثم خذها إلى الميدان."
+    "en": "The budget does not cover them all. Choose the ones that stop the attacks, then go back to the range and try them.",
+    "ar": "الميزانية لا تكفي لها كلها، فاختر ما يوقف الهجمات، ثم ارجع إلى الميدان وجربها."
   },
   "def.budget": {
     "en": "Budget",
@@ -281,83 +293,83 @@
   },
   "def.spent": {
     "en": "Spent",
-    "ar": "المنفق"
+    "ar": "المصروف"
   },
   "def.remaining": {
     "en": "Remaining",
     "ar": "المتبقي"
   },
   "def.over": {
-    "en": "Over budget by {n}",
-    "ar": "تجاوزت الميزانية بمقدار {n}"
+    "en": "You are over the budget. Take something out.",
+    "ar": "تجاوزت الميزانية، فأزل بعض ما اخترت."
+  },
+  "def.point": {
+    "en": "point",
+    "ar": "نقطة"
   },
   "def.points": {
     "en": "points",
-    "ar": "نقطة"
-  },
-  "def.cost": {
-    "en": "Cost",
-    "ar": "التكلفة"
-  },
-  "def.enable": {
-    "en": "Enable this control",
-    "ar": "فعّل هذا الضابط"
+    "ar": "نقاط"
   },
   "def.blocks": {
-    "en": "Blocks",
-    "ar": "يحجب"
+    "en": "Stops",
+    "ar": "يوقف"
   },
   "def.detects": {
     "en": "Detects",
     "ar": "يكشف"
   },
+  "def.recovers": {
+    "en": "Restores after",
+    "ar": "يعيد التشغيل بعد"
+  },
+  "def.fr": {
+    "en": "Requirement",
+    "ar": "المتطلب"
+  },
+  "def.coverage": {
+    "en": "What they cover",
+    "ar": "ما تغطيه"
+  },
   "def.coverageFR": {
-    "en": "Coverage by foundational requirement",
-    "ar": "التغطية حسب المتطلب الأساسي"
+    "en": "IEC 62443 requirements",
+    "ar": "متطلبات IEC 62443"
   },
   "def.coverageZone": {
-    "en": "Coverage by level",
-    "ar": "التغطية حسب المستوى"
+    "en": "Levels of the network",
+    "ar": "مستويات الشبكة"
   },
   "def.clear": {
-    "en": "Clear all",
-    "ar": "امسح الكل"
+    "en": "Clear",
+    "ar": "إلغاء الاختيار"
   },
   "def.selectAll": {
-    "en": "Select all",
-    "ar": "اختر الكل"
+    "en": "Choose all",
+    "ar": "اختيار الكل"
   },
   "def.summary": {
-    "en": "With these defenses, {n} of {total} attacks are stopped before they reach the process.",
-    "ar": "بهذه الدفاعات تُوقف {n} من {total} هجمات قبل أن تبلغ العملية."
+    "en": "With these, {n} of {total} attacks stop before they touch the process.",
+    "ar": "بهذه الدفاعات تتوقف {n} من {total} هجمات قبل أن تمس عمل المصنع."
   },
-  "def.saved": {
-    "en": "Saved in this browser",
-    "ar": "محفوظ في هذا المتصفح"
-  },
-  "def.storageOff": {
-    "en": "Browser storage is off, so your choices are not saved.",
-    "ar": "تخزين المتصفح معطّل لذا لا تُحفظ اختياراتك."
-  },
-  "def.scenariosBlocked": {
-    "en": "Scenarios this control affects",
-    "ar": "السيناريوهات التي يؤثر فيها هذا الضابط"
+  "def.affordHint": {
+    "en": "More than what is left of the budget.",
+    "ar": "أكثر مما بقي من الميزانية."
   },
   "arch.title": {
-    "en": "Plant architecture",
-    "ar": "معمارية المصنع"
+    "en": "The plant network",
+    "ar": "شبكة المصنع"
   },
   "arch.intro": {
-    "en": "The plant network is drawn in levels, and every defense belongs to one of them.",
-    "ar": "تُرسم شبكة المصنع في مستويات وينتمي كل دفاع إلى واحد منها."
+    "en": "The network is drawn in levels, from the offices down to the field, and every defense sits at one of them.",
+    "ar": "الشبكة مرسومة في مستويات، من المكاتب نزولا إلى الأجهزة في الميدان، ولكل دفاع مستوى يقع فيه."
   },
-  "arch.purdue": {
-    "en": "Levels of the plant network",
-    "ar": "مستويات شبكة المصنع"
+  "arch.level": {
+    "en": "Level {n}",
+    "ar": "المستوى {n}"
   },
   "arch.fr": {
     "en": "The seven foundational requirements of IEC 62443",
-    "ar": "المتطلبات الأساسية السبعة لمعيار IEC 62443"
+    "ar": "المتطلبات الأساسية السبعة في معيار IEC 62443"
   },
   "arch.assets": {
     "en": "Assets",
@@ -367,21 +379,25 @@
     "en": "Defenses at this level",
     "ar": "الدفاعات في هذا المستوى"
   },
+  "arch.chosen": {
+    "en": "chosen",
+    "ar": "مختار"
+  },
   "glo.title": {
     "en": "Glossary",
     "ar": "المسرد"
   },
   "glo.intro": {
-    "en": "The operational technology and control system terms used across the range.",
-    "ar": "مصطلحات التقنيات التشغيلية وأنظمة التحكم المستخدمة في الميدان."
+    "en": "The terms of operational technology and gas liquefaction used in the range.",
+    "ar": "مصطلحات التقنيات التشغيلية وإسالة الغاز كما ترد في الميدان."
   },
   "glo.search": {
-    "en": "Search terms",
-    "ar": "ابحث في المصطلحات"
+    "en": "Search the glossary",
+    "ar": "ابحث في المسرد"
   },
   "glo.count": {
-    "en": "{n} terms",
-    "ar": "{n} مصطلحًا"
+    "en": "Terms: {n}",
+    "ar": "عدد المصطلحات: {n}"
   },
   "glo.ref": {
     "en": "Reference",
@@ -389,98 +405,110 @@
   },
   "empty.search": {
     "en": "Nothing matches your search.",
-    "ar": "لا شيء يطابق بحثك."
+    "ar": "لا يوجد ما يطابق بحثك."
   },
   "about.title": {
     "en": "About Mirqab",
     "ar": "عن مرقاب"
   },
+  "about.whatTitle": {
+    "en": "What it is",
+    "ar": "ما هو"
+  },
   "about.what": {
-    "en": "Mirqab is an open cyber range for a fictional LNG plant, built so defenders in Qatar can practise protecting industrial control systems.",
-    "ar": "مرقاب ميدان سيبراني مفتوح لمصنع افتراضي للغاز المسال بُني حتى يتدرب المدافعون في قطر على حماية أنظمة التحكم الصناعية."
+    "en": "Mirqab is a cyber range for a fictional liquefied natural gas plant in Qatar, where people who protect industrial control systems can practice without risk to a real one.",
+    "ar": "مرقاب ميدان سيبراني لمصنع غاز مسال افتراضي في قطر، يتدرب فيه من يحمي أنظمة التحكم الصناعية بلا خطر على مصنع حقيقي."
+  },
+  "about.howTitle": {
+    "en": "How it works",
+    "ar": "كيف يعمل"
   },
   "about.how": {
-    "en": "You set your defenses within a budget, launch one of the attack paths and watch the process react in real time as the safety system decides the ending.",
-    "ar": "تحدد دفاعاتك ضمن ميزانية وتطلق أحد مسارات الهجوم وتشاهد العملية تتفاعل لحظيًا بينما يقرر نظام السلامة النهاية."
+    "en": "You choose defenses within a budget and launch one of four attacks. It moves step by step until a defense stops it. If it reaches the process, the safety system stops the plant and burns the gas at the flare, unless the attacker has disabled it.",
+    "ar": "تختار الدفاعات في حدود الميزانية، ثم تبدأ هجوما من أربعة، فيمضي خطوة بعد خطوة حتى يوقفه دفاع، وإن وصل إلى عمل المصنع أوقفه نظام السلامة وأحرق الغاز في الشعلة، إلا إذا عطله المهاجم."
+  },
+  "about.sourceTitle": {
+    "en": "What it is built on",
+    "ar": "على ماذا بني"
   },
   "about.source": {
-    "en": "The controls follow NIST SP 800-82, the zones and requirements follow IEC 62443, the attack steps follow MITRE ATT&CK for ICS, and the incident playbooks follow the NCSA National Incident Management Framework.",
-    "ar": "تتبع الضوابط دليل NIST SP 800-82 وتتبع المناطق والمتطلبات معيار IEC 62443 وتتبع خطوات الهجوم إطار MITRE ATT&CK وتتبع أدلة الحوادث الإطار الوطني لإدارة الحوادث."
+    "en": "The defenses draw on NIST SP 800-82. The levels follow the Purdue model, the requirements IEC 62443, the attack steps MITRE ATT&CK for ICS, and the response the National Incident Management Framework of Qatar's National Cyber Security Agency.",
+    "ar": "مرجع الدفاعات دليل NIST SP 800-82، والمستويات من نموذج بيردو، والمتطلبات من معيار IEC 62443، وخطوات الهجوم من إطار MITRE ATT&CK للأنظمة الصناعية، والاستجابة من الإطار الوطني لإدارة الحوادث الصادر عن الوكالة الوطنية للأمن السيبراني في قطر."
+  },
+  "about.limitsTitle": {
+    "en": "Its limits",
+    "ar": "حدوده"
   },
   "about.disclaimer": {
-    "en": "The plant is fictional and composite, it represents no real facility, and the attack paths carry no operational detail that could aid an attacker.",
-    "ar": "المصنع افتراضي مركب ولا يمثل أي منشأة حقيقية ولا تحمل مسارات الهجوم أي تفصيل تشغيلي قد يعين مهاجمًا."
+    "en": "The plant is fictional and stands for no real facility. The attack paths carry no operational detail that could help an attacker.",
+    "ar": "المصنع افتراضي ولا يمثل أي منشأة حقيقية، وليس في مسارات الهجوم تفصيل تشغيلي ينفع مهاجما."
+  },
+  "about.mcpTitle": {
+    "en": "The MCP server",
+    "ar": "خادم MCP"
   },
   "about.mcp": {
-    "en": "An MCP server ships with the range so an AI assistant can teach from the same plant, controls, attack paths and playbooks.",
-    "ar": "يأتي مع الميدان خادم MCP حتى يتمكن مساعد الذكاء الاصطناعي من التعليم من المصنع والضوابط ومسارات الهجوم والأدلة نفسها."
+    "en": "A read-only MCP server comes with the range. A program that supports MCP can read the plant, the defenses, the attack paths and the response playbooks from it, and try any set of defenses.",
+    "ar": "مع الميدان خادم MCP للقراءة فقط، تقرأ منه البرامج التي تدعم MCP بيانات المصنع والدفاعات ومسارات الهجوم وأدلة الاستجابة، وتجرب به أي مجموعة من الدفاعات."
   },
   "about.nameTitle": {
     "en": "The name",
     "ar": "الاسم"
   },
   "about.name": {
-    "en": "Mirqab is the lookout instrument the watchman observed through from Qatar's old forts, and from the Mirqab you watch over the plant and defend it.",
-    "ar": "المرقاب هو أداة الرصد التي كان الحارس يراقب بها من حصون قطر القديمة ومن المرقاب تراقب المصنع وتدافع عنه."
+    "en": "A mirqab is the instrument a watchman looked through from the old forts of Qatar. From this one you watch over the plant and defend it.",
+    "ar": "المرقاب أداة الرصد التي كان الحارس ينظر بها من حصون قطر القديمة، ومن هذا المرقاب تراقب المصنع وتدافع عنه."
+  },
+  "about.authorTitle": {
+    "en": "The author and the book",
+    "ar": "المؤلف والكتاب"
+  },
+  "about.author": {
+    "en": "Mirqab is by Ali AlEnezi, and what is in it is used to update his books on cybersecurity in the Arabian Gulf.",
+    "ar": "مرقاب من إعداد علي العنزي، وتستخدم معلوماته في تحديث كتابيه عن الأمن السيبراني في الخليج العربي."
+  },
+  "about.book": {
+    "en": "What Mirqab adds to the book",
+    "ar": "ما يضيفه مرقاب إلى الكتاب"
   },
   "about.sources": {
     "en": "Sources",
     "ar": "المصادر"
   },
   "about.code": {
-    "en": "Source code",
-    "ar": "الشفرة المصدرية"
+    "en": "Code on GitHub",
+    "ar": "الشيفرة على GitHub"
   },
   "footer.license": {
-    "en": "Open source under the MIT licence. The referenced standards and frameworks belong to their owners.",
-    "ar": "مفتوح المصدر بترخيص MIT وتبقى المعايير والأطر المشار إليها ملكًا لأصحابها."
+    "en": "MIT license. The standards and frameworks named here belong to their owners.",
+    "ar": "الأداة برخصة MIT، والمعايير والأطر المذكورة فيها ملك لأصحابها."
   },
   "footer.version": {
     "en": "Version {v}",
     "ar": "الإصدار {v}"
   },
   "footer.framework": {
-    "en": "NCSA incident framework",
-    "ar": "إطار الحوادث الوطني"
-  },
-  "theme.toLight": {
-    "en": "Light",
-    "ar": "فاتح"
-  },
-  "theme.toDark": {
-    "en": "Dark",
-    "ar": "داكن"
-  },
-  "theme.label": {
-    "en": "Switch theme",
-    "ar": "تبديل السمة"
-  },
-  "range.detectedFlag": {
-    "en": "Detected",
-    "ar": "مكشوف"
-  },
-  "def.affordHint": {
-    "en": "This control would take you over budget.",
-    "ar": "هذا الضابط سيتجاوز بك الميزانية."
-  },
-  "mini.release": {
-    "en": "a release is possible",
-    "ar": "التسرب ممكن"
+    "en": "The national incident framework",
+    "ar": "الإطار الوطني لإدارة الحوادث"
   },
   "popup.title": {
     "en": "For learning only",
-    "ar": "لأغراض التعليم فقط"
+    "ar": "للتعلم فقط"
   },
   "popup.body1": {
-    "en": "Mirqab is an educational cyber range. The plant is fictional and composite, and it has no relation to any real facility or company.",
-    "ar": "مرقاب ميدان سيبراني تعليمي والمصنع فيه افتراضي مركب لا علاقة له بأي منشأة حقيقية أو جهة حقيقية."
+    "en": "Mirqab is independent work by Ali AlEnezi. The plant is fictional and has nothing to do with any real facility or company, and the range does not represent the National Cyber Security Agency of Qatar.",
+    "ar": "مرقاب عمل مستقل لعلي العنزي، والمصنع فيه افتراضي لا صلة له بأي منشأة أو شركة حقيقية، ولا يمثل الوكالة الوطنية للأمن السيبراني في قطر."
   },
   "popup.body2": {
-    "en": "Use it to learn defensive engineering, not to operate or interfere with any live system.",
-    "ar": "استخدمه لتعلم هندسة الدفاع لا لتشغيل أي نظام فعلي أو العبث به."
+    "en": "Use it to learn how a plant is defended, never to operate a live system or interfere with one.",
+    "ar": "استخدمه لتتعلم كيف تحمى المصانع، لا لتشغيل نظام قائم أو العبث به."
   },
   "popup.ack": {
     "en": "I understand",
     "ar": "فهمت"
+  },
+  "popup.tour": {
+    "en": "Take the tour",
+    "ar": "جولة في الأداة"
   }
 }

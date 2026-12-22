@@ -4,176 +4,488 @@
       "id": "remote-liq",
       "order": 1,
       "en": "Remote access to the cold box",
-      "ar": "وصول عن بُعد إلى الصندوق البارد",
+      "ar": "الوصول عن بعد إلى الصندوق البارد",
       "inspiration": {
-        "en": "Inspired by intrusions that began with stolen remote access to an operator network.",
-        "ar": "مستوحى من اختراقات بدأت بوصول عن بُعد مسروق إلى شبكة المشغّل."
+        "en": "Modeled on intrusions that began with stolen remote access to an operator's network.",
+        "ar": "مأخوذ عن اختراقات بدأت بحساب مسروق للوصول عن بعد إلى شبكة منشأة."
       },
       "target_var": "mr_pressure",
       "critical_step": "s1_manip",
       "safety_step": null,
       "effect_per_tick": 0.9,
       "steps": [
-        { "id": "s1_access", "en": "Stolen remote credentials", "ar": "بيانات دخول عن بُعد مسروقة",
-          "technique": { "id": "T0822", "en": "External Remote Services", "ar": "خدمات الوصول عن بُعد الخارجية" },
-          "summary": { "en": "The attacker signs in through the remote access gateway with credentials taken from a contractor.", "ar": "يدخل المهاجم عبر بوابة الوصول عن بُعد ببيانات أُخذت من مقاول." },
-          "blocked_by": ["mfa_remote"], "detected_by": ["logging_soc"] },
-        { "id": "s1_pivot", "en": "Cross into the plant network", "ar": "العبور إلى شبكة المصنع",
-          "technique": { "id": "T0866", "en": "Exploitation of Remote Services", "ar": "استغلال خدمات الوصول عن بُعد" },
-          "summary": { "en": "With no boundary in the way the attacker crosses from the business network into the plant network.", "ar": "مع غياب أي حاجز يعبر المهاجم من شبكة الأعمال إلى شبكة المصنع." },
-          "blocked_by": ["idmz", "segmentation"], "detected_by": [] },
-        { "id": "s1_hmi", "en": "Reach an operator console", "ar": "الوصول إلى شاشة مشغّل",
-          "technique": { "id": "T0855", "en": "Unauthorized Command Message", "ar": "رسالة أمر غير مصرّح بها" },
-          "summary": { "en": "The attacker reaches an operator console and prepares to send commands to the process.", "ar": "يصل المهاجم إلى شاشة مشغّل ويتهيأ لإرسال أوامر إلى العملية." },
-          "blocked_by": ["least_priv"], "detected_by": [] },
-        { "id": "s1_manip", "en": "Cut the cooling", "ar": "خفض التبريد",
-          "technique": { "id": "T0836", "en": "Modify Parameter", "ar": "تعديل معامل التشغيل" },
-          "summary": { "en": "The attacker changes the liquefaction setpoint so cooling drops and the refrigerant pressure begins to climb.", "ar": "يغيّر المهاجم ضبط الإسالة فيقل التبريد ويبدأ ضغط المبرّد في الارتفاع." },
-          "blocked_by": [], "detected_by": ["net_monitor", "ids_ot"] }
+        {
+          "id": "s1_access",
+          "en": "Stolen remote credentials",
+          "ar": "بيانات دخول مسروقة",
+          "technique": {
+            "id": "T0822",
+            "en": "External Remote Services",
+            "ar": "خدمات الوصول عن بعد الخارجية"
+          },
+          "summary": {
+            "en": "The attacker signs in at the remote access gateway with a contractor's credentials.",
+            "ar": "يدخل المهاجم من بوابة الوصول عن بعد ببيانات أخذها من مقاول."
+          },
+          "blocked_by": [
+            "mfa_remote"
+          ],
+          "detected_by": [
+            "logging_soc"
+          ]
+        },
+        {
+          "id": "s1_pivot",
+          "en": "Cross into the plant network",
+          "ar": "العبور إلى شبكة المصنع",
+          "technique": {
+            "id": "T0866",
+            "en": "Exploitation of Remote Services",
+            "ar": "استغلال خدمات الوصول عن بعد"
+          },
+          "summary": {
+            "en": "Nothing stands in the way, so the attacker crosses from the business network into the plant network.",
+            "ar": "لا حاجز في الطريق، فيعبر المهاجم من شبكة المكاتب إلى شبكة المصنع."
+          },
+          "blocked_by": [
+            "idmz",
+            "segmentation"
+          ],
+          "detected_by": []
+        },
+        {
+          "id": "s1_hmi",
+          "en": "Reach an operator console",
+          "ar": "الوصول إلى شاشة المشغل",
+          "technique": {
+            "id": "T0855",
+            "en": "Unauthorized Command Message",
+            "ar": "أمر تحكم غير مصرح به"
+          },
+          "summary": {
+            "en": "The attacker gets to an operator console and prepares to send commands to the process.",
+            "ar": "يصل المهاجم إلى شاشة المشغل، ويستعد لإرسال أوامره إلى العملية."
+          },
+          "blocked_by": [
+            "least_priv"
+          ],
+          "detected_by": []
+        },
+        {
+          "id": "s1_manip",
+          "en": "Cut the cooling",
+          "ar": "إضعاف التبريد",
+          "technique": {
+            "id": "T0836",
+            "en": "Modify Parameter",
+            "ar": "تغيير قيم التشغيل"
+          },
+          "summary": {
+            "en": "The attacker changes the liquefaction setpoint. Cooling drops and the refrigerant pressure begins to climb.",
+            "ar": "يغير المهاجم القيمة المضبوطة للإسالة، فيضعف التبريد ويبدأ ضغط وسيطه في الارتفاع."
+          },
+          "blocked_by": [],
+          "detected_by": [
+            "net_monitor",
+            "ids_ot"
+          ]
+        }
       ],
       "lesson": {
-        "en": "A stolen login should never reach the process, and an intact safety system keeps a manipulation from becoming a release.",
-        "ar": "لا ينبغي أن يصل دخول مسروق إلى العملية أبدًا كما أن نظام السلامة السليم يمنع التلاعب من أن يصير تسربًا."
+        "en": "A stolen login should never reach the process. If it does, an intact safety system keeps the manipulation from becoming a release.",
+        "ar": "لا يجوز أن يصل حساب مسروق إلى عمل المصنع، وإن وصل فنظام السلامة السليم يمنع أن يصير التلاعب تسربا."
       },
       "playbook": {
-        "prepare": { "en": "Put remote access behind a jump host and rehearse a control room response for a process alarm.", "ar": "اجعل الوصول عن بُعد خلف مضيف وسيط ودرّب غرفة التحكم على الاستجابة لإنذار العملية." },
-        "detect": { "en": "Treat an out of place setpoint change as an incident, record it and report it to the national agency within two hours.", "ar": "عامل أي تغيير ضبط في غير محله كحادث وسجّله وأبلغ الوكالة الوطنية به خلال ساعتين." },
-        "assess": { "en": "Confirm which console issued the change and whether the refrigerant pressure is rising toward its trip.", "ar": "تأكد من الشاشة التي أصدرت التغيير ومما إذا كان ضغط المبرّد يرتفع نحو حد الإيقاف." },
-        "contain": { "en": "Cut the remote session, isolate the console and let the safety trip protect the liquefaction unit.", "ar": "اقطع الجلسة عن بُعد واعزل الشاشة ودع إيقاف السلامة يحمي وحدة الإسالة." },
-        "eradicate": { "en": "Revoke the stolen credentials and remove the attacker's access from the gateway.", "ar": "ألغِ البيانات المسروقة وأزل وصول المهاجم من البوابة." },
-        "recover": { "en": "Return the setpoint to normal under a verified operator and restart the unit from a safe state.", "ar": "أعد الضبط إلى وضعه الطبيعي بإشراف مشغّل موثوق وأعد تشغيل الوحدة من حالة آمنة." },
-        "postincident": { "en": "Enforce multifactor remote access and a boundary between the business and plant networks.", "ar": "افرض وصولًا عن بُعد متعدد العوامل وحاجزًا بين شبكتي الأعمال والمصنع." }
+        "prepare": {
+          "en": "Put remote access behind a jump host, and rehearse how the control room answers a process alarm.",
+          "ar": "ضع الوصول عن بعد خلف خادم قفز، ودرب غرفة التحكم على الاستجابة لإنذارات العملية."
+        },
+        "detect": {
+          "en": "Treat a setpoint change that is out of place as an incident. Record it and report it to the national agency within two hours.",
+          "ar": "عامل كل تغيير في غير محله على القيم المضبوطة معاملة الحادثة، وسجله، وأبلغ به الوكالة الوطنية خلال ساعتين."
+        },
+        "assess": {
+          "en": "Find out which console made the change, and whether the refrigerant pressure is rising toward its trip point.",
+          "ar": "تأكد من الشاشة التي صدر منها التغيير، وهل يصعد ضغط وسيط التبريد نحو حد الإيقاف."
+        },
+        "contain": {
+          "en": "Cut the remote session, isolate the console and let the safety trip protect the liquefaction unit.",
+          "ar": "اقطع الجلسة واعزل الشاشة، واترك نظام السلامة يحمي وحدة الإسالة."
+        },
+        "eradicate": {
+          "en": "Revoke the stolen credentials and close the attacker's way in at the gateway.",
+          "ar": "ألغ بيانات الدخول المسروقة، وأغلق الطريق الذي دخل منه المهاجم في البوابة."
+        },
+        "recover": {
+          "en": "Have a verified operator put the setpoint back to normal, then restart the unit from a safe state.",
+          "ar": "ليعد مشغل موثوق القيمة إلى وضعها الطبيعي، ثم شغل الوحدة من حالة آمنة."
+        },
+        "postincident": {
+          "en": "Require multifactor authentication for remote access, and put a boundary between the business and plant networks.",
+          "ar": "اجعل المصادقة متعددة العوامل شرطا للوصول عن بعد، وضع حاجزا بين شبكة المكاتب وشبكة المصنع."
+        }
       }
     },
     {
       "id": "safety-target",
       "order": 2,
-      "en": "The safety system in the crosshairs",
-      "ar": "نظام السلامة في مرمى الهجوم",
+      "en": "Going for the safety system",
+      "ar": "نظام السلامة هو الهدف",
       "inspiration": {
-        "en": "Inspired by a known attack that targeted a plant safety system directly.",
-        "ar": "مستوحى من هجوم معروف استهدف نظام سلامة مصنع مباشرة."
+        "en": "Modeled on a known attack that went straight for the safety system of a plant.",
+        "ar": "مأخوذ عن هجوم معروف قصد نظام السلامة في أحد المصانع مباشرة."
       },
       "target_var": "mr_pressure",
       "critical_step": "s2_pressure",
       "safety_step": "s2_reprogram",
       "effect_per_tick": 1.1,
       "steps": [
-        { "id": "s2_phish", "en": "Phishing an engineer", "ar": "تصيّد مهندس",
-          "technique": { "id": "T0865", "en": "Spearphishing Attachment", "ar": "مرفق تصيّد موجّه" },
-          "summary": { "en": "A crafted attachment gives the attacker a first foothold on an engineer's machine.", "ar": "يمنح مرفق مُعد المهاجم موطئ قدم أول على جهاز مهندس." },
-          "blocked_by": ["email_filter"], "detected_by": [] },
-        { "id": "s2_ews", "en": "Take the engineering workstation", "ar": "السيطرة على محطة العمل الهندسية",
-          "technique": { "id": "T0818", "en": "Engineering Workstation Compromise", "ar": "اختراق محطة العمل الهندسية" },
-          "summary": { "en": "From that foothold the attacker takes the engineering workstation that programs the controllers.", "ar": "من ذلك الموطئ يسيطر المهاجم على محطة العمل الهندسية التي تبرمج أجهزة التحكم." },
-          "blocked_by": ["allowlist_ews", "edr_l3"], "detected_by": [] },
-        { "id": "s2_reach_sis", "en": "Reach the safety controller", "ar": "الوصول إلى متحكم السلامة",
-          "technique": { "id": "T0866", "en": "Exploitation of Remote Services", "ar": "استغلال خدمات الوصول عن بُعد" },
-          "summary": { "en": "Because the safety system shares the network the attacker reaches its controller.", "ar": "لأن نظام السلامة يشارك الشبكة يصل المهاجم إلى متحكمه." },
-          "blocked_by": ["sis_zone"], "detected_by": ["ids_ot"] },
-        { "id": "s2_reprogram", "en": "Disable the safety trip", "ar": "تعطيل إيقاف السلامة",
-          "technique": { "id": "T0889", "en": "Modify Program", "ar": "تعديل البرنامج" },
-          "summary": { "en": "The attacker rewrites the safety logic so it will not trip on high pressure.", "ar": "يعيد المهاجم كتابة منطق السلامة حتى لا يشغّل الإيقاف عند ارتفاع الضغط." },
-          "blocked_by": ["sis_keyswitch"], "detected_by": ["net_monitor"] },
-        { "id": "s2_pressure", "en": "Drive the pressure up", "ar": "رفع الضغط",
-          "technique": { "id": "T0836", "en": "Modify Parameter", "ar": "تعديل معامل التشغيل" },
-          "summary": { "en": "With the trip gone the attacker drives the refrigerant pressure past its safe limit.", "ar": "مع زوال الإيقاف يرفع المهاجم ضغط المبرّد فوق حده الآمن." },
-          "blocked_by": [], "detected_by": ["net_monitor"] }
+        {
+          "id": "s2_phish",
+          "en": "Phishing an engineer",
+          "ar": "تصيد أحد المهندسين",
+          "technique": {
+            "id": "T0865",
+            "en": "Spearphishing Attachment",
+            "ar": "مرفق في رسالة تصيد موجهة"
+          },
+          "summary": {
+            "en": "An attachment made for the purpose gives the attacker a first foothold on an engineer's machine.",
+            "ar": "يدخل المهاجم إلى جهاز أحد المهندسين بمرفق أعده لذلك."
+          },
+          "blocked_by": [
+            "email_filter"
+          ],
+          "detected_by": []
+        },
+        {
+          "id": "s2_ews",
+          "en": "Take the engineering workstation",
+          "ar": "السيطرة على محطة العمل الهندسية",
+          "technique": {
+            "id": "T0818",
+            "en": "Engineering Workstation Compromise",
+            "ar": "اختراق محطة العمل الهندسية"
+          },
+          "summary": {
+            "en": "From that foothold the attacker takes the engineering workstation that programs the controllers.",
+            "ar": "ومن جهاز المهندس يسيطر على محطة العمل الهندسية التي تبرمج منها وحدات التحكم."
+          },
+          "blocked_by": [
+            "allowlist_ews",
+            "edr_l3"
+          ],
+          "detected_by": []
+        },
+        {
+          "id": "s2_reach_sis",
+          "en": "Reach the safety controller",
+          "ar": "الوصول إلى وحدة السلامة",
+          "technique": {
+            "id": "T0866",
+            "en": "Exploitation of Remote Services",
+            "ar": "استغلال خدمات الوصول عن بعد"
+          },
+          "summary": {
+            "en": "The safety system shares the network, so the attacker reaches its controller.",
+            "ar": "نظام السلامة على الشبكة نفسها، فيصل المهاجم إلى وحدة التحكم فيه."
+          },
+          "blocked_by": [
+            "sis_zone"
+          ],
+          "detected_by": [
+            "ids_ot"
+          ]
+        },
+        {
+          "id": "s2_reprogram",
+          "en": "Disable the safety trip",
+          "ar": "تعطيل الإيقاف الآلي",
+          "technique": {
+            "id": "T0889",
+            "en": "Modify Program",
+            "ar": "تغيير برنامج وحدة التحكم"
+          },
+          "summary": {
+            "en": "The attacker rewrites the safety logic so it will not trip on high pressure.",
+            "ar": "يعيد المهاجم كتابة برنامج السلامة، فلا يوقف المصنع عند ارتفاع الضغط."
+          },
+          "blocked_by": [
+            "sis_keyswitch"
+          ],
+          "detected_by": [
+            "net_monitor"
+          ]
+        },
+        {
+          "id": "s2_pressure",
+          "en": "Drive the pressure up",
+          "ar": "رفع الضغط",
+          "technique": {
+            "id": "T0836",
+            "en": "Modify Parameter",
+            "ar": "تغيير قيم التشغيل"
+          },
+          "summary": {
+            "en": "With the trip gone, the attacker drives the refrigerant pressure past its safe limit.",
+            "ar": "يرفع المهاجم ضغط وسيط التبريد فوق حده الآمن، ولا يبقى ما يوقفه."
+          },
+          "blocked_by": [],
+          "detected_by": [
+            "net_monitor"
+          ]
+        }
       ],
       "lesson": {
-        "en": "The safety system is the last line, so it belongs in its own zone behind a key that a remote attacker cannot turn.",
-        "ar": "نظام السلامة هو الخط الأخير لذا يجب أن يكون في منطقة خاصة به خلف مفتاح لا يستطيع مهاجم عن بُعد إدارته."
+        "en": "The safety system is the last line. It belongs in its own zone, behind a key that a remote attacker cannot turn.",
+        "ar": "نظام السلامة آخر خط، فمكانه منطقة مستقلة، وخلف مفتاح لا يستطيع مهاجم بعيد أن يديره."
       },
       "playbook": {
-        "prepare": { "en": "Place the safety system on its own zone and keep its key switch in run so the logic cannot be changed remotely.", "ar": "ضع نظام السلامة على منطقة خاصة به وأبقِ مفتاحه على وضع التشغيل حتى لا يُغيَّر منطقه عن بُعد." },
-        "detect": { "en": "Treat any write to the safety controller as a critical incident and report it to the national agency within two hours.", "ar": "عامل أي كتابة إلى متحكم السلامة كحادث حرج وأبلغ الوكالة الوطنية به خلال ساعتين." },
-        "assess": { "en": "Determine whether the safety logic was changed and whether the refrigerant pressure is still protected.", "ar": "حدد ما إذا كان منطق السلامة قد تغير وما إذا كان ضغط المبرّد ما يزال محميًا." },
-        "contain": { "en": "Move the unit to a safe state by hand, isolate the safety zone and the engineering workstation.", "ar": "انقل الوحدة إلى حالة آمنة يدويًا واعزل منطقة السلامة ومحطة العمل الهندسية." },
-        "eradicate": { "en": "Restore the safety logic from a trusted copy and remove the attacker from the workstation.", "ar": "استعد منطق السلامة من نسخة موثوقة وأزل المهاجم من محطة العمل." },
-        "recover": { "en": "Prove the safety trip works on a real high reading before the unit returns to service.", "ar": "أثبت أن إيقاف السلامة يعمل على قراءة مرتفعة حقيقية قبل عودة الوحدة إلى الخدمة." },
-        "postincident": { "en": "Separate safety from control for good and require a physical key for any change to safety logic.", "ar": "افصل السلامة عن التحكم نهائيًا واشترط مفتاحًا ماديًا لأي تغيير في منطق السلامة." }
+        "prepare": {
+          "en": "Put the safety system in its own zone and keep its key switch in run, so its logic cannot be changed remotely.",
+          "ar": "ضع نظام السلامة في منطقة مستقلة، وأبق مفتاحه على وضع التشغيل، فلا يغير أحد برنامجه عن بعد."
+        },
+        "detect": {
+          "en": "Treat any write to the safety controller as a critical incident, and report it to the national agency within two hours.",
+          "ar": "عامل كل كتابة إلى وحدة السلامة معاملة الحادثة الحرجة، وأبلغ بها الوكالة الوطنية خلال ساعتين."
+        },
+        "assess": {
+          "en": "Find out whether the safety logic was changed, and whether the refrigerant pressure is still protected.",
+          "ar": "تأكد هل تغير برنامج السلامة، وهل ما زال ضغط وسيط التبريد محميا."
+        },
+        "contain": {
+          "en": "Bring the unit to a safe state by hand, then isolate the safety zone and the engineering workstation.",
+          "ar": "انقل الوحدة يدويا إلى حالة آمنة، واعزل منطقة السلامة ومحطة العمل الهندسية."
+        },
+        "eradicate": {
+          "en": "Restore the safety logic from a trusted copy, and remove the attacker from the workstation.",
+          "ar": "أعد برنامج السلامة من نسخة موثوقة، وأخرج المهاجم من محطة العمل."
+        },
+        "recover": {
+          "en": "Prove that the safety trip works on a real high reading before the unit returns to service.",
+          "ar": "تأكد أن نظام السلامة يوقف الوحدة عند قراءة مرتفعة حقيقية قبل أن تعود إلى الخدمة."
+        },
+        "postincident": {
+          "en": "Separate safety from control for good, and require a physical key for any change to the safety logic.",
+          "ar": "افصل السلامة عن التحكم فصلا دائما، ولا يتغير برنامجها إلا بمفتاح في الجهاز نفسه."
+        }
       }
     },
     {
       "id": "false-readings",
       "order": 3,
-      "en": "False readings on the board",
-      "ar": "قراءات مزيفة على الشاشة",
+      "en": "False readings in the control room",
+      "ar": "قراءات مزيفة في غرفة التحكم",
       "inspiration": {
-        "en": "Inspired by attacks that showed operators a normal picture while the process drifted.",
-        "ar": "مستوحى من هجمات أظهرت للمشغّلين صورة طبيعية بينما انحرفت العملية."
+        "en": "Modeled on attacks that showed operators a normal picture while the process drifted.",
+        "ar": "مأخوذ عن هجمات أظهرت للمشغلين صورة طبيعية بينما انحرفت العملية."
       },
       "target_var": "tank_pressure",
       "critical_step": "s3_drift",
       "safety_step": null,
       "effect_per_tick": 3.4,
       "steps": [
-        { "id": "s3_historian", "en": "Pivot through the historian", "ar": "العبور من مؤرّخ البيانات",
-          "technique": { "id": "T0866", "en": "Exploitation of Remote Services", "ar": "استغلال خدمات الوصول عن بُعد" },
-          "summary": { "en": "The attacker uses the data historian as a quiet bridge deeper into the plant.", "ar": "يستخدم المهاجم مؤرّخ البيانات جسرًا هادئًا أعمق داخل المصنع." },
-          "blocked_by": ["allowlist_ews"], "detected_by": ["edr_l3"] },
-        { "id": "s3_mitm", "en": "Fake the board values", "ar": "تزييف قيم الشاشة",
-          "technique": { "id": "T0856", "en": "Spoof Reporting Message", "ar": "تزييف رسالة الإبلاغ" },
-          "summary": { "en": "The attacker replays normal values to the board so the operator sees nothing wrong.", "ar": "يعيد المهاجم بث قيم طبيعية إلى الشاشة حتى لا يرى المشغّل أي خلل." },
-          "blocked_by": ["hmi_integrity"], "detected_by": ["net_monitor"] },
-        { "id": "s3_drift", "en": "Drift the tank pressure", "ar": "دفع ضغط الخزان",
-          "technique": { "id": "T0836", "en": "Modify Parameter", "ar": "تعديل معامل التشغيل" },
-          "summary": { "en": "Hidden behind the faked view the attacker lets the tank pressure drift upward.", "ar": "خلف الرؤية المزيفة يترك المهاجم ضغط الخزان ينحرف صعودًا." },
-          "blocked_by": ["hmi_integrity"], "detected_by": [] }
+        {
+          "id": "s3_historian",
+          "en": "Pivot through the historian",
+          "ar": "العبور من خادم البيانات التاريخية",
+          "technique": {
+            "id": "T0866",
+            "en": "Exploitation of Remote Services",
+            "ar": "استغلال خدمات الوصول عن بعد"
+          },
+          "summary": {
+            "en": "The attacker uses the data historian as a quiet bridge deeper into the plant.",
+            "ar": "يعبر المهاجم من خادم البيانات التاريخية إلى داخل المصنع من غير أن يلفت النظر."
+          },
+          "blocked_by": [
+            "allowlist_ews"
+          ],
+          "detected_by": [
+            "edr_l3"
+          ]
+        },
+        {
+          "id": "s3_mitm",
+          "en": "Fake the values on the screen",
+          "ar": "تزييف قيم الشاشة",
+          "technique": {
+            "id": "T0856",
+            "en": "Spoof Reporting Message",
+            "ar": "تزييف رسائل القراءات"
+          },
+          "summary": {
+            "en": "The attacker replays normal values to the control room, so the operator sees nothing wrong.",
+            "ar": "يعيد المهاجم إرسال قيم طبيعية إلى غرفة التحكم، فلا يرى المشغل أي خلل."
+          },
+          "blocked_by": [
+            "hmi_integrity"
+          ],
+          "detected_by": [
+            "net_monitor"
+          ]
+        },
+        {
+          "id": "s3_drift",
+          "en": "Let the tank pressure drift",
+          "ar": "ترك ضغط الخزان يرتفع",
+          "technique": {
+            "id": "T0836",
+            "en": "Modify Parameter",
+            "ar": "تغيير قيم التشغيل"
+          },
+          "summary": {
+            "en": "Behind the faked screen the attacker lets the tank pressure drift upward.",
+            "ar": "وخلف الشاشة المزيفة يترك ضغط الخزان يرتفع شيئا فشيئا."
+          },
+          "blocked_by": [
+            "hmi_integrity"
+          ],
+          "detected_by": []
+        }
       ],
       "lesson": {
-        "en": "A safety trip reads the real sensor and not the board, so it protects the plant even when the view is a lie.",
-        "ar": "يقرأ إيقاف السلامة المجس الحقيقي لا الشاشة لذا يحمي المصنع حتى عندما تكون الرؤية كذبة."
+        "en": "The safety trip reads the real sensor and not the screen, so it protects the plant even when the screen lies.",
+        "ar": "يقرأ نظام السلامة المستشعر الحقيقي لا الشاشة، فيحمي المصنع حتى حين تكذب الشاشة."
       },
       "playbook": {
-        "prepare": { "en": "Cross check the board against independent sensors and keep the safety trip on its own reading.", "ar": "طابق الشاشة مع مجسات مستقلة وأبقِ إيقاف السلامة على قراءته الخاصة." },
-        "detect": { "en": "Notice when the board holds perfectly steady while an independent reading disagrees, and record it.", "ar": "لاحظ حين تثبت الشاشة ثباتًا تامًا بينما تخالفها قراءة مستقلة وسجّل ذلك." },
-        "assess": { "en": "Compare the field sensors with the board to learn the true tank pressure.", "ar": "قارن مجسات الميدان بالشاشة لمعرفة ضغط الخزان الحقيقي." },
-        "contain": { "en": "Trust the field readings, act on the real pressure and isolate the historian.", "ar": "ثق بقراءات الميدان وتصرف وفق الضغط الحقيقي واعزل المؤرّخ." },
-        "eradicate": { "en": "Remove the attacker from the historian and restore honest reporting to the board.", "ar": "أزل المهاجم من المؤرّخ وأعد الإبلاغ الصادق إلى الشاشة." },
-        "recover": { "en": "Bring the tank pressure back to normal and confirm the board matches the field again.", "ar": "أعد ضغط الخزان إلى وضعه الطبيعي وتأكد أن الشاشة تطابق الميدان مجددًا." },
-        "postincident": { "en": "Make reading integrity and sensor cross check a standing part of the control system.", "ar": "اجعل سلامة القراءات والمطابقة بين المجسات جزءًا دائمًا من نظام التحكم." }
+        "prepare": {
+          "en": "Compare the screen with independent sensors, and keep the safety trip on a reading of its own.",
+          "ar": "قارن الشاشة بمستشعرات مستقلة، واجعل لنظام السلامة قراءة خاصة به."
+        },
+        "detect": {
+          "en": "Notice when the screen holds perfectly steady while an independent reading disagrees, and record it.",
+          "ar": "انتبه حين تثبت الشاشة ثباتا تاما وتخالفها قراءة مستقلة، وسجل ذلك."
+        },
+        "assess": {
+          "en": "Compare the field sensors with the screen to learn the true tank pressure.",
+          "ar": "قارن مستشعرات الميدان بالشاشة لتعرف ضغط الخزان الحقيقي."
+        },
+        "contain": {
+          "en": "Trust the field readings, act on the real pressure and isolate the historian.",
+          "ar": "اعتمد على قراءات الميدان، وتصرف وفق الضغط الحقيقي، واعزل خادم البيانات التاريخية."
+        },
+        "eradicate": {
+          "en": "Remove the attacker from the historian, and restore honest reporting to the control room.",
+          "ar": "أخرج المهاجم من خادم البيانات التاريخية، وأعد القراءات الصحيحة إلى غرفة التحكم."
+        },
+        "recover": {
+          "en": "Bring the tank pressure back to normal, and confirm that the screen matches the field again.",
+          "ar": "أعد ضغط الخزان إلى وضعه الطبيعي، وتأكد أن الشاشة عادت تطابق الميدان."
+        },
+        "postincident": {
+          "en": "Make the comparison of readings with independent sensors a permanent part of the control system.",
+          "ar": "اجعل مقارنة القراءات بالمستشعرات المستقلة جزءا دائما من نظام التحكم."
+        }
       }
     },
     {
       "id": "ransomware-ops",
       "order": 4,
       "en": "Ransomware at operations",
-      "ar": "برامج الفدية في العمليات",
+      "ar": "برمجية فدية في إدارة التشغيل",
       "inspiration": {
-        "en": "Inspired by ransomware that forced plants to weigh running blind against shutting down.",
-        "ar": "مستوحى من برامج فدية أجبرت مصانع على الموازنة بين التشغيل الأعمى والإيقاف."
+        "en": "Modeled on ransomware that left plants to choose between running blind and shutting down.",
+        "ar": "مأخوذ عن برمجيات فدية خيرت مصانع بين العمل بلا رؤية والإيقاف."
       },
       "target_var": null,
       "critical_step": "s4_encrypt",
       "safety_step": null,
       "effect_per_tick": 0,
       "steps": [
-        { "id": "s4_phish", "en": "Phishing foothold", "ar": "موطئ عبر التصيّد",
-          "technique": { "id": "T0865", "en": "Spearphishing Attachment", "ar": "مرفق تصيّد موجّه" },
-          "summary": { "en": "A phishing message plants ransomware on a machine at the operations level.", "ar": "تزرع رسالة تصيّد برنامج فدية على جهاز في مستوى العمليات." },
-          "blocked_by": ["email_filter"], "detected_by": [] },
-        { "id": "s4_spread", "en": "Spread across operations", "ar": "الانتشار في العمليات",
-          "technique": { "id": "T0866", "en": "Exploitation of Remote Services", "ar": "استغلال خدمات الوصول عن بُعد" },
-          "summary": { "en": "The ransomware spreads across the operations servers and reaches for the historian and the workstation.", "ar": "ينتشر برنامج الفدية عبر خوادم العمليات ويطال المؤرّخ ومحطة العمل." },
-          "blocked_by": ["segmentation", "patch_ews"], "detected_by": ["idmz"] },
-        { "id": "s4_encrypt", "en": "Encrypt and blind operations", "ar": "التشفير وإعماء العمليات",
-          "technique": { "id": "T0826", "en": "Loss of Availability", "ar": "فقدان التوافر" },
-          "summary": { "en": "The servers are encrypted, the history and engineering are lost and the board loses its wider view.", "ar": "تُشفَّر الخوادم فيُفقد السجل والهندسة وتفقد الشاشة رؤيتها الأوسع." },
-          "blocked_by": [], "detected_by": ["edr_l3", "backups", "net_monitor", "logging_soc"] }
+        {
+          "id": "s4_phish",
+          "en": "Phishing foothold",
+          "ar": "الدخول برسالة تصيد",
+          "technique": {
+            "id": "T0865",
+            "en": "Spearphishing Attachment",
+            "ar": "مرفق في رسالة تصيد موجهة"
+          },
+          "summary": {
+            "en": "A phishing message plants ransomware on a machine at the operations level.",
+            "ar": "تزرع رسالة تصيد برمجية الفدية في جهاز عند مستوى التشغيل."
+          },
+          "blocked_by": [
+            "email_filter"
+          ],
+          "detected_by": []
+        },
+        {
+          "id": "s4_spread",
+          "en": "Spread across operations",
+          "ar": "الانتشار بين خوادم التشغيل",
+          "technique": {
+            "id": "T0866",
+            "en": "Exploitation of Remote Services",
+            "ar": "استغلال خدمات الوصول عن بعد"
+          },
+          "summary": {
+            "en": "The ransomware spreads across the operations servers and reaches for the historian and the workstation.",
+            "ar": "تنتشر البرمجية بين خوادم التشغيل، وتبلغ خادم البيانات التاريخية ومحطة العمل."
+          },
+          "blocked_by": [
+            "segmentation",
+            "patch_ews"
+          ],
+          "detected_by": [
+            "idmz"
+          ]
+        },
+        {
+          "id": "s4_encrypt",
+          "en": "Encrypt and blind operations",
+          "ar": "التشفير وإطفاء الشاشات",
+          "technique": {
+            "id": "T0826",
+            "en": "Loss of Availability",
+            "ar": "فقدان التوافر"
+          },
+          "summary": {
+            "en": "The servers are encrypted, the history and the engineering files are lost, and the control room loses its wider view.",
+            "ar": "تشفر الخوادم، فيضيع سجل القراءات والملفات الهندسية، وتفقد غرفة التحكم رؤيتها للمصنع كله."
+          },
+          "blocked_by": [],
+          "detected_by": [
+            "edr_l3",
+            "net_monitor",
+            "logging_soc"
+          ]
+        }
       ],
       "lesson": {
-        "en": "Segments and offline backups let the plant keep control and recover, so ransomware at operations need not stop the process.",
-        "ar": "يتيح التقسيم والنسخ الاحتياطية غير المتصلة للمصنع أن يحتفظ بالتحكم ويتعافى لذا لا يلزم أن توقف برامج الفدية العملية."
+        "en": "With the network segmented and the backups offline, the plant keeps control and recovers. Ransomware at operations need not stop the process.",
+        "ar": "بتجزئة الشبكة وبنسخ مفصولة عنها يبقى التحكم في يد المصنع حتى يتعافى، فلا يلزم أن توقف برمجية الفدية العملية."
       },
       "playbook": {
-        "prepare": { "en": "Segment operations from local control and keep offline backups that are tested for restore.", "ar": "افصل العمليات عن التحكم المحلي واحفظ نسخًا احتياطية غير متصلة تُختبر للاستعادة." },
-        "detect": { "en": "Act on the first sign of encryption or lost hosts, record it and report the critical incident to the national agency within two hours.", "ar": "تصرف عند أول علامة تشفير أو فقدان خوادم وسجّلها وأبلغ الوكالة الوطنية بالحادث الحرج خلال ساعتين." },
-        "assess": { "en": "Decide whether local control is still healthy so the plant can run safely while operations is down.", "ar": "قرر ما إذا كان التحكم المحلي ما يزال سليمًا حتى يعمل المصنع بأمان أثناء تعطل العمليات." },
-        "contain": { "en": "Isolate the operations network from local control and from the enterprise.", "ar": "اعزل شبكة العمليات عن التحكم المحلي وعن المؤسسة." },
-        "eradicate": { "en": "Wipe the infected servers and remove the ransomware and its foothold.", "ar": "امسح الخوادم المصابة وأزل برنامج الفدية وموطئه." },
-        "recover": { "en": "Restore the servers from offline backups and return history and engineering to service.", "ar": "استعد الخوادم من النسخ الاحتياطية غير المتصلة وأعد السجل والهندسة إلى الخدمة." },
-        "postincident": { "en": "Strengthen segmentation and email defense and confirm the backups restore within the time the plant needs.", "ar": "عزّز التقسيم ودفاع البريد وتأكد أن النسخ الاحتياطية تُستعاد خلال الوقت الذي يحتاجه المصنع." }
+        "prepare": {
+          "en": "Separate operations from local control, and keep offline backups whose restore is tested.",
+          "ar": "افصل خوادم التشغيل عن التحكم المحلي، واحتفظ بنسخ احتياطية مفصولة عن الشبكة وجرب استعادتها."
+        },
+        "detect": {
+          "en": "Act on the first sign of encryption or lost hosts. Record it and report the critical incident to the national agency within two hours.",
+          "ar": "تحرك عند أول علامة على التشفير أو فقدان الخوادم، وسجلها، وأبلغ الوكالة الوطنية بالحادثة الحرجة خلال ساعتين."
+        },
+        "assess": {
+          "en": "Decide whether local control is still healthy, so the plant can run safely while operations is down.",
+          "ar": "تأكد هل ما زال التحكم المحلي سليما، ليعمل المصنع بأمان وخوادم التشغيل متوقفة."
+        },
+        "contain": {
+          "en": "Isolate the operations network from local control and from the enterprise.",
+          "ar": "اعزل شبكة التشغيل عن التحكم المحلي وعن شبكة المؤسسة."
+        },
+        "eradicate": {
+          "en": "Wipe the infected servers, and remove the ransomware and the way it got in.",
+          "ar": "امسح الخوادم المصابة، وأزل البرمجية، وسد الطريق الذي دخلت منه."
+        },
+        "recover": {
+          "en": "Restore the servers from offline backups, and return the history and the engineering files to service.",
+          "ar": "استعد الخوادم من النسخ المفصولة عن الشبكة، وأعد سجل القراءات والملفات الهندسية إلى الخدمة."
+        },
+        "postincident": {
+          "en": "Strengthen segmentation and mail defense, and confirm that the backups restore within the time the plant needs.",
+          "ar": "قو تجزئة الشبكة وحماية البريد، وتأكد أن النسخ تستعاد في الوقت الذي يحتاج إليه المصنع."
+        }
       }
     }
   ]

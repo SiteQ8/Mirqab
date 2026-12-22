@@ -32,6 +32,10 @@ test('dynamic UI families are complete', () => {
   for (const s of ['armed', 'disabled', 'tripped']) need(`sis.${s}`);
   for (const o of ['contained', 'safeTrip', 'release', 'disruption']) { need(`outcome.${o}`); need(`outcome.${o}Msg`); }
   for (const s of ['blocked', 'detected', 'open', 'pending']) need(`kill.${s}`);
+  for (const s of ['safe', 'warn', 'trip']) need(`scale.${s}`);
+  for (const s of ['idle', 'lit']) need(`flare.${s}`);
+  for (const s of ['what', 'how', 'source', 'limits', 'mcp', 'name', 'author']) need(`about.${s}Title`);
+  for (const s of ['point', 'points']) need(`def.${s}`);
   assert.deepEqual(missing, [], `incomplete families: ${missing.join(', ')}`);
 });
 

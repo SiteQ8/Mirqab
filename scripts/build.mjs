@@ -1,5 +1,5 @@
-// Assemble data/src/*.json into docs/data/bundle.json. With --check it verifies the bundle is
-// up to date instead of writing it. No dependencies.
+// Puts data/src/*.json together into docs/data/bundle.json. With --check it only says whether the
+// bundle is up to date.
 import { readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { join } from 'node:path';
@@ -36,7 +36,7 @@ const controlIds = new Set(controls.controls.map((c) => c.id));
 const stepIds = new Set();
 for (const sc of scenarios.scenarios) for (const st of sc.steps) stepIds.add(st.id);
 for (const c of controls.controls) {
-  for (const s of [...c.blocks, ...c.detects]) if (!stepIds.has(s)) problems.push(`control ${c.id} references unknown step ${s}`);
+  for (const s of [...c.blocks, ...c.detects, ...(c.recovers || [])]) if (!stepIds.has(s)) problems.push(`control ${c.id} references unknown step ${s}`);
 }
 for (const sc of scenarios.scenarios) {
   const ids = sc.steps.map((s) => s.id);
