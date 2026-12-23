@@ -3,9 +3,9 @@
     "en": "A cyber range for a liquefied natural gas plant in Qatar",
     "ar": "ميدان سيبراني للتدريب على حماية مصنع غاز مسال في قطر"
   },
-  "mast.source": {
-    "en": "Choose the plant's defenses, launch an attack on it and see what happens. Every defense answers a requirement of IEC 62443, every attack step is a technique from MITRE ATT&CK for ICS, and a critical incident is reported to Qatar's National Cyber Security Agency within two hours.",
-    "ar": "تختار دفاعات المصنع، ثم تبدأ عليه هجوما وترى ما يحدث، ولكل دفاع متطلب يقابله في معيار IEC 62443، ولكل خطوة هجوم تقنية في إطار MITRE ATT&CK، والحادثة الحرجة تبلغ بها الوكالة الوطنية للأمن السيبراني خلال ساعتين."
+  "mast.line": {
+    "en": "Choose the defenses of a gas plant and see whether the attacker gets through.",
+    "ar": "اختر دفاعات مصنع الغاز، وانظر هل يصل المهاجم."
   },
   "skip": {
     "en": "Skip to the content",
@@ -472,8 +472,8 @@
     "ar": "مرقاب من إعداد علي العنزي، وتستخدم معلوماته في تحديث كتابيه عن الأمن السيبراني في الخليج العربي."
   },
   "about.book": {
-    "en": "What Mirqab adds to the book",
-    "ar": "ما يضيفه مرقاب إلى الكتاب"
+    "en": "How Mirqab works, on one whole attack",
+    "ar": "كيف يعمل مرقاب على هجوم كامل"
   },
   "about.sources": {
     "en": "Sources",
