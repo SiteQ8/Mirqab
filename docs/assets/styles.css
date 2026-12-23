@@ -340,6 +340,37 @@ main { padding-block: 32px 64px; outline: 0; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
 }
-@media print {
+@media print { /* on paper the colours of the light theme, whatever the screen has */
+  :root, :root[data-theme='dark'], :root[data-theme='light'] {
+    color-scheme: light;
+    --bg: #ffffff;
+    --head: #ffffff;
+    --foot: #ffffff;
+    --surface: #ffffff;
+    --surface-2: #ffffff;
+    --unit: #ffffff;
+    --glass: #ffffff;
+    --head-ink: #0f1e2e;
+    --head-soft: #4c6073;
+    --head-edge: #5d7489;
+    --line: #cbd6df;
+    --line-strong: #8ea2b4;
+    --edge: #5d7489;
+    --ink: #0f1e2e;
+    --muted: #34475a;
+    --faint: #4c6073;
+    --accent: #1d5aa0;
+    --pipe: #7d94a9;
+    --ok: #1d5aa0;
+    --warn: #80580d;
+    --danger: #ab480a;
+    --info: #0f1e2e;
+    --flame: #80580d;
+    --zone-ok: #8fb3da;
+    --zone-warn: #d3a94c;
+    --zone-trip: #cf6a24;
+  }
   .tabs, .mast-tools, .launch, .budget-actions, .hint, .outcome .btn { display: none; }
+  .budget { position: static; }
+  .unit::before, .unit::after, .scale, .scale i::before, .flare::after, .key span::before, .step > strong::before, .meter, .meter i, .bar i, .bar i::before { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 }
